@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+Pro:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream text-vernil-900 font-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .vintage-button {
+    @apply px-6 py-3 bg-vernil-700 text-cream font-display 
+           border-2 border-vernil-900 rounded-sm shadow-vintage
+           hover:bg-vernil-600 transition-all duration-300
+           focus:outline-none focus:ring-2 focus:ring-vernil-500;
+  }
+  
+  .vintage-card {
+    @apply bg-cream border border-vernil-200 rounded-sm p-6
+           shadow-vintage;
+  }
+
+  .nav-link {
+    @apply text-vernil-800 hover:text-vernil-600 transition-colors
+           font-display text-lg;
+  }
+
+  .shadow-vintage {
+    box-shadow: 3px 3px 0 theme('colors.vernil.900');
+  }
+}

@@ -1,0 +1,2352 @@
+import React from 'react';
+import { Calendar, Heart, ArrowLeft } from 'lucide-react';
+import { Link, useParams, Navigate } from 'react-router-dom';
+import { getWhatsAppLink } from '../utils/whatsapp';
+
+interface BlogArticleData {
+  id: number;
+  title: string;
+  author: string;
+  date: string;
+  readTime: string;
+  content: React.ReactNode;
+  slug: string;
+}
+
+const BlogArticle = () => {
+  const { slug } = useParams<{ slug: string }>();
+
+  const articles: BlogArticleData[] = [
+    {
+      id: 18,
+      slug: "test-rapid-hba1c-depistare-diabet-prediabet",
+      title: "Test rapid pentru depistarea diabetului și prediabetului – Hemoglobina glicozilată (HbA1c)",
+      author: "Dr. Cismaș Andreea",
+      date: "4 Martie 2026",
+      readTime: "5",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <p className="text-lg text-vernil-800">
+                La <strong>CordAorta Med</strong>, am introdus o nouă tehnologie medicală modernă – <strong>analizorul Performa A1c</strong>, care ne permite să detectăm prediabetul și diabetul în doar câteva secunde, direct în cabinet.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce este hemoglobina glicozilată (HbA1c)?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Hemoglobina glicozilată este o analiză care arată <strong>media valorilor glicemiei din ultimele 3 luni</strong>.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Spre deosebire de glicemia simplă, care poate varia de la o oră la alta, HbA1c oferă o <strong>imagine de ansamblu</strong> a modului în care organismul tău gestionează zahărul în sânge pe termen lung.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-amber-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce este important acest test?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Pentru că <strong>diabetul și prediabetul evoluează silențios</strong>. Mulți pacienți nu știu că au această afecțiune, până când apar complicațiile grave:
+              </p>
+              <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                <li>infarct miocardic</li>
+                <li>accident vascular cerebral</li>
+                <li>afectarea rinichilor, nervilor sau vaselor de sânge</li>
+              </ul>
+              <div className="bg-amber-50 p-4 rounded mt-4">
+                <p className="text-lg text-vernil-900 font-semibold">
+                  Un rezultat crescut al HbA1c poate fi primul semn că organismul tău are nevoie de atenție și echilibru.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum se face testul?
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white p-4 rounded-lg">
+                  <p className="text-lg text-vernil-800 flex items-start">
+                    <span className="text-vernil-600 font-bold mr-2">&#10004;</span>
+                    O picătură de sânge capilar sau venos
+                  </p>
+                </div>
+                <div className="bg-white p-4 rounded-lg">
+                  <p className="text-lg text-vernil-800 flex items-start">
+                    <span className="text-vernil-600 font-bold mr-2">&#10004;</span>
+                    Rezultat în câteva secunde
+                  </p>
+                </div>
+                <div className="bg-white p-4 rounded-lg">
+                  <p className="text-lg text-vernil-800 flex items-start">
+                    <span className="text-vernil-600 font-bold mr-2">&#10004;</span>
+                    Fără să fie nevoie să fii nemâncat
+                  </p>
+                </div>
+                <div className="bg-white p-4 rounded-lg">
+                  <p className="text-lg text-vernil-800 flex items-start">
+                    <span className="text-vernil-600 font-bold mr-2">&#10004;</span>
+                    Interpretare imediată de către medicul cardiolog
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce la CordAorta Med?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Pentru că privim inima ca parte dintr-un întreg. <strong>Diabetul dezechilibrat este una dintre cele mai frecvente cauze ale bolilor cardiovasculare.</strong>
+              </p>
+              <p className="text-lg text-vernil-800">
+                Prin detectarea precoce a dezechilibrelor glicemice, putem interveni rapid, prevenind complicațiile majore.
+              </p>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Programează-te acum
+              </h3>
+              <p className="text-lg mb-2">
+                <strong>CordAorta Med</strong>
+              </p>
+              <p className="text-lg mb-2">
+                Str. Steagului nr. 91A, Arad
+              </p>
+              <p className="text-lg mb-4">
+                Telefon: <strong>0742 040 182</strong> sau <strong>0754 508 172</strong>
+              </p>
+              <p className="text-lg italic">
+                Diagnostic precis, imediat, fără așteptare. Pentru o inimă sănătoasă, controlul glicemiei este primul pas.
+              </p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 17,
+      slug: "kinetoterapie-recuperare-cardiovasculara-musculoscheletala",
+      title: "Kinetoterapie pentru recuperare cardiovasculară și musculoscheletală",
+      author: "Dr. Cismaș Andreea",
+      date: "4 Martie 2026",
+      readTime: "6",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="rounded-lg overflow-hidden">
+              <img
+                src="https://i.imgur.com/EB4uW2I.jpeg"
+                alt="Kinetoterapie pentru recuperare cardiovasculară și musculoscheletală"
+                className="w-full h-auto rounded-lg"
+              />
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <p className="text-lg text-vernil-800">
+                La CordAorta Med, credem că recuperarea nu înseamnă doar refacerea forței fizice, ci și redobândirea echilibrului inimii și circulației.
+              </p>
+              <p className="text-lg text-vernil-800 mt-4">
+                Sub îndrumarea kinetoterapeutei <strong>Scrob Cătălina</strong>, oferim programe personalizate de kinetoterapie și recuperare medicală pentru afecțiuni cardiovasculare și musculoscheletale, <strong>în contract cu Casa de Asigurări de Sănătate (CAS)</strong>.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Recuperare cardiovasculară
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">Destinată pacienților cu:</p>
+              <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800 mb-6">
+                <li>infarct miocardic în antecedente</li>
+                <li>cardiopatie ischemică cronică</li>
+                <li>insuficiență cardiacă</li>
+                <li>hipertensiune arterială</li>
+                <li>aritmii cardiace (fibrilație atrială, extrasistole etc.)</li>
+                <li>post-intervenții coronariene (angioplastie, stent, by-pass aorto-coronarian)</li>
+                <li>post-intervenții valvulare</li>
+                <li>sindroame de anxietate cu manifestări cardiace (palpitații, dispnee de efort)</li>
+                <li>oboseală, intoleranță la efort, dispnee la efort minim</li>
+              </ul>
+              <div className="bg-vernil-50 p-4 rounded">
+                <h4 className="text-xl font-semibold text-vernil-900 mb-2">Obiective:</h4>
+                <p className="text-lg text-vernil-800">
+                  Creșterea toleranței la efort, reglarea tensiunii arteriale, reducerea frecvenței cardiace de repaus, oxigenarea țesuturilor și îmbunătățirea calității vieții.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Recuperare vasculară
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">Pentru pacienții cu:</p>
+              <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800 mb-6">
+                <li>arteriopatie obliterantă a membrelor inferioare</li>
+                <li>insuficiență venoasă cronică, varice, picioare grele</li>
+                <li>post-tromboză venoasă profundă</li>
+                <li>stază limfatică (limfedem) – drenaj prin masaj și gimnastică</li>
+              </ul>
+              <div className="bg-vernil-50 p-4 rounded">
+                <h4 className="text-xl font-semibold text-vernil-900 mb-2">Obiective:</h4>
+                <p className="text-lg text-vernil-800">
+                  Stimularea circulației, reducerea edemelor, ameliorarea durerii, redarea mobilității și prevenirea complicațiilor vasculare.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Alte tipuri de recuperare
+              </h3>
+              <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                <li>recuperare post-AVC (neurologică)</li>
+                <li>recuperare ortopedică și post-traumatică</li>
+                <li>recuperare după intervenții chirurgicale</li>
+                <li>kinetoterapie pentru dureri de coloană, musculatura spatelui și alte articulații</li>
+                <li>reeducare posturală și programe de tonifiere generală</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Abordare integrată CordAorta Med
+              </h3>
+              <p className="text-lg mb-4">
+                Fiecare pacient este evaluat medical și beneficiază de un plan personalizat, coordonat între medicul cardiolog și kinetoterapeut, pentru o recuperare sigură și eficientă.
+              </p>
+              <div className="bg-cream/10 p-5 rounded mt-6">
+                <p className="text-lg mb-2">
+                  <strong>Str. Steagului, nr 91 A - Arad</strong>
+                </p>
+                <p className="text-lg mb-4">
+                  Programări: <strong>0754 508 172</strong>
+                </p>
+                <p className="text-lg italic">
+                  Serviciile de kinetoterapie pot fi accesate cu bilet de trimitere CAS sau în regim privat.
+                </p>
+              </div>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 16,
+      slug: "captopril-sublingual-riscuri",
+      title: "De ce nu mai folosim Captopril sub limbă? Lecții din practică și ghidurile actuale",
+      author: "Dr. Cismaș Andreea",
+      date: "14 Decembrie 2025",
+      readTime: "8",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6 italic">
+            (Articolul de mai jos nu are scop academic, ci informativ. Am formulat conținutul într-un limbaj accesibil pacienților, pentru a clarifica pe înțelesul tuturor modul corect de gestionare a tensiunii arteriale și riscurile anumitor practici.)
+          </p>
+
+          <div className="space-y-8">
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <p className="text-lg text-vernil-800 mb-4">
+                Mult timp, Captoprilul sublingual a fost considerat soluția rapidă „de urgență" atunci când tensiunea arterială creștea brusc. Astăzi însă, ghidurile moderne arată că această practică este depășită și poate fi periculoasă, deoarece determină scăderi rapide și imprevizibile ale tensiunii, cu risc de hipoperfuzie cerebrală.
+              </p>
+              <div className="bg-white p-5 rounded">
+                <p className="text-lg text-vernil-900 font-semibold mb-3">Recomandările actuale sunt clare:</p>
+                <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                  <li>hipertensiunea severă fără simptome acute se tratează prin scădere treptată a tensiunii, prin ajustarea tratamentului oral</li>
+                  <li>urgențele hipertensive reale necesită tratament intravenos, monitorizat</li>
+                  <li>Captoprilul sublingual nu este inclus în opțiunile moderne pentru scăderea acută a tensiunii</li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce este riscant Captoprilul sublingual?
+              </h3>
+
+              <div className="space-y-5">
+                <div className="bg-vernil-50 p-4 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">Scădere prea rapidă a tensiunii</h4>
+                  <p className="text-lg text-vernil-800">
+                    La un pacient hipertensiv cronic, o reducere bruscă de la valori foarte mari (de exemplu 200 mmHg) la valori aparent „bune" (120/80 mmHg) poate afecta sever perfuzia cerebrală.
+                  </p>
+                </div>
+
+                <div className="bg-vernil-50 p-4 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">Administrare peste tratamentul de fond</h4>
+                  <p className="text-lg text-vernil-800">
+                    Dacă pacientul ia deja medicație din aceeași clasă, fluctuațiile tensionale devin și mai mari.
+                  </p>
+                </div>
+
+                <div className="bg-vernil-50 p-4 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">Efect imprevizibil</h4>
+                  <p className="text-lg text-vernil-800">
+                    În situații acute este nevoie de control fin al tensiunii, nu de scăderi dramatice și necontrolate.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Caz real la CordAorta Med – ce s-a întâmplat cu un pacient care lua Captopril de 3 ori/zi
+              </h3>
+
+              <p className="text-lg text-vernil-800 mb-4">
+                Ieri, un pacient s-a prezentat pentru prima dată în clinica noastră, trimis pentru evaluare cardiologică și monitorizare Holter, după o vizită în UPU cu două zile înainte pentru valori tensionale &gt;200 mmHg, fluctuații pe care pacientul le avea de aproximativ 3 săptămâni.
+              </p>
+
+              <p className="text-lg text-vernil-800 mb-4">
+                Pacientul relata că, temându-se de recurența tensiunilor mari, își administrase Captopril si de trei ori pe zi, pe lângă tratamentul său de fond (Triplixam). La sosirea în cabinet, tensiunea era 120/80 mmHg — o valoare care, raportată la administrările repetate de Captopril, indică o scădere probabil bruscă, nu un control stabil al hipertensiunii.
+              </p>
+
+              <div className="bg-white p-5 rounded mb-4 border-l-4 border-red-600">
+                <h4 className="text-xl font-semibold text-vernil-900 mb-3">Debutul simptomelor neurologice în timpul ecocardiografiei</h4>
+                <p className="text-lg text-vernil-800 mb-3">
+                  În timpul ecocardiografiei, pacientul a început să descrie:
+                </p>
+                <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                  <li>amorțeală la nivelul mâinii stângi</li>
+                  <li>imposibilitatea de a o menține sub cap</li>
+                  <li>ulterior amorțeală și slăbiciune în piciorul stâng</li>
+                  <li>pierderea progresivă a sensibilității la nivelul hemicorpului stâng</li>
+                  <li>amorțeală a maxilarului</li>
+                  <li>apoi, în aproximativ 20 de minute, imposibilitatea de a se mai ține în picioare</li>
+                </ul>
+              </div>
+
+              <div className="bg-vernil-900 text-cream p-4 rounded mb-4">
+                <p className="text-lg font-semibold">
+                  Toate aceste manifestări sunt simptome clasice de accident vascular ischemic.
+                </p>
+              </div>
+
+              <p className="text-lg text-vernil-800 mb-4">
+                Am sunat imediat la 112, exact ceea ce trebuie să facă oricine observă simptome neurologice acute. Intervenția rapidă este esențială pentru ca pacientul să poată beneficia de tratamentul specific disponibil în primele ore.
+              </p>
+
+              <div className="bg-white p-4 rounded">
+                <p className="text-lg text-vernil-900 font-semibold">
+                  Acest caz demonstrează riscul real al scăderilor bruște ale tensiunii induse de Captoprilul sublingual și importanța unei monitorizări corecte.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum se gestionează corect tensiunea crescută?
+              </h3>
+
+              <div className="space-y-5">
+                <div className="bg-white p-5 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-3">HTA severă fără simptome</h4>
+                  <ul className="space-y-2 text-lg text-vernil-800">
+                    <li>✓ Ajustarea treptată a tratamentului oral de fond</li>
+                    <li>✓ Monitorizare atentă</li>
+                    <li className="text-red-600 font-semibold">✗ Fără Captopril sublingual</li>
+                  </ul>
+                </div>
+
+                <div className="bg-white p-5 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-3">Suspiciune de AVC sau urgență hipertensivă cu simptome</h4>
+                  <ul className="space-y-2 text-lg text-vernil-800">
+                    <li>✓ Sunați imediat la 112</li>
+                    <li>✓ Transport rapid într-un centru cu competențe neurologice</li>
+                    <li>✓ Tratament intravenos, controlat, conform ghidurilor</li>
+                    <li className="text-red-600 font-semibold">✗ Fără administrare de medicamente rapide acasă</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Concluzie
+              </h3>
+              <p className="text-xl mb-4 font-semibold">
+                Captoprilul sub limbă nu mai este o opțiune sigură pentru controlul valorilor tensionale crescute.
+              </p>
+              <p className="text-lg mb-4">
+                Nu este recomandat de ghidurile moderne, iar scăderea bruscă pe care o produce poate afecta grav perfuzia cerebrală și poate precipita un accident vascular ischemic, așa cum a demonstrat cazul recent din clinica noastră.
+              </p>
+              <p className="text-xl font-display text-center mt-6">
+                Tensiunea arterială trebuie tratată gradual, corect, monitorizat și personalizat, pentru a proteja pacientul și a preveni complicațiile severe.
+              </p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 14,
+      slug: "sangerari-sub-tratament-anticoagulant",
+      title: "Sângerările sub tratament anticoagulant – un semnal de ALARMĂ",
+      author: "Dr. Cismaș Andreea",
+      date: "23 Noiembrie 2025",
+      readTime: "7",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6 leading-relaxed">
+            Tratamentul anticoagulant modern (DOAC) sau AVK reduce dramatic riscul de accident vascular cerebral, embolie pulmonară sau alte tromboze. Conform ghidurilor ESC 2024, ACC 2020, EHRA 2021 și actualizărilor clinice din 2025, scăderea dozelor de anticoagulant în fața unei sângerări este o eroare dacă nu este investigată cauza reală.
+          </p>
+
+          <div className="bg-vernil-900 text-cream p-6 rounded-lg mb-8">
+            <p className="text-xl font-semibold text-center">
+              Anticoagulantul nu produce tumori, ulcerații sau leziuni structurale. El doar le face vizibile. 🩸
+            </p>
+          </div>
+
+          <div className="space-y-8">
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Caz clinic recent – Radiografia normală nu înseamnă pacient sănătos
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Un pacient trimis recent pentru „ajustarea anticoagulantului" deoarece "tușea și scuipa sânge" a venit cu o radiografie toracică normală.
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                Recomandarea de la medicul de familie a fost: <span className="font-semibold">"Reduceți doza de anticoagulant."</span>
+              </p>
+              <div className="bg-white p-4 rounded mb-4">
+                <p className="text-lg text-vernil-900 font-semibold">
+                  Conform ghidurilor internaționale, hemoptizia nu se explică niciodată prin anticoagulant, iar o radiografie normală NU exclude cancerul pulmonar!
+                </p>
+              </div>
+              <p className="text-lg text-vernil-800 mb-4">
+                În cabinet, am spus: <span className="italic">"Nu se poate. Sigur este ceva, dar nu se vede la radiografie. Trimitem la CT."</span>
+              </p>
+              <div className="bg-vernil-100 p-5 rounded border-2 border-vernil-700">
+                <h4 className="text-xl font-semibold text-vernil-900 mb-3">Rezultatul CT – partea relevantă clinic:</h4>
+                <p className="text-lg text-vernil-900 font-semibold italic">
+                  Tumoră pulmonară în lobul inferior stâng, aproximativ 36 mm, cu contur spiculiform și amputarea unei bronșii subsegmentare, asociind atelectazie periferică.
+                </p>
+              </div>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Acesta este un cancer pulmonar invizibil pe radiografia de torace, dar clar pe CT.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Dacă s-ar fi redus anticoagulantul fără investigație:
+              </h3>
+              <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                <li>diagnosticul s-ar fi întârziat</li>
+                <li>riscul de AVC ar fi crescut, pacientul fiind cu fibrilație atrială permanentă</li>
+                <li>boala ar fi evoluat silențios</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce spun ghidurile despre sângerările sub anticoagulant
+              </h3>
+
+              <div className="space-y-6">
+                <div className="bg-white p-5 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-3">Hemoptizie</h4>
+                  <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                    <li>Radiografia NU este suficientă</li>
+                    <li>CT toracic obligatoriu dacă hemoptizia persistă</li>
+                    <li>DOAC-urile NU produc hemoptizie</li>
+                  </ul>
+                </div>
+
+                <div className="bg-white p-5 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-3">Hemoragii digestive</h4>
+                  <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                    <li>Necesită gastroscopie / colonoscopie, nu reducerea dozei</li>
+                    <li>Adesea descoperim: cancer gastric/colonic, polipi, angiodisplazii</li>
+                  </ul>
+                </div>
+
+                <div className="bg-white p-5 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-3">Hematurie</h4>
+                  <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                    <li>Necesită evaluare urologică, ecografie și adesea CT</li>
+                    <li>Cele mai multe cazuri ascund tumori renale sau vezicale</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce nu reducem anticoagulantul?
+              </h3>
+              <ul className="list-disc list-inside space-y-3 text-lg text-vernil-800">
+                <li>Reducerea dozelor crește riscul de AVC cu 30–50% (ESC 2024)</li>
+                <li>Subdozarea dublează riscul de tromboză (EHRA 2021)</li>
+                <li>Reducerea nu oprește sângerarea dacă există o cauză organică reală</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Concluzie
+              </h3>
+              <p className="text-xl mb-6 font-semibold">
+                Anticoagulantul nu este problema. Leziunea care provoacă sângerarea este problema. 🩸
+              </p>
+
+              <div className="space-y-4 text-lg mb-6">
+                <p className="font-semibold">În fața unei sângerări:</p>
+                <ul className="list-disc list-inside space-y-2">
+                  <li>nu reducem tratamentul</li>
+                  <li>nu ne liniștim cu o radiografie</li>
+                  <li>căutăm cauza reală prin investigația adecvată</li>
+                </ul>
+              </div>
+
+              <div className="space-y-3 text-lg mb-6">
+                <p>✓ Hemoptizia necesită CT</p>
+                <p>✓ Sângerarea digestivă necesită endoscopie</p>
+                <p>✓ Hematuria necesită evaluare urologică completă</p>
+              </div>
+
+              <p className="text-xl font-display text-center mt-6">
+                Sângerarea este un semnal de alarmă. Nu îl ignorăm. Îl investigăm. 🙏
+              </p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 13,
+      slug: "diabetul-zaharat-boala-intregului-organism",
+      title: "Diabetul Zaharat – O Boală a Întregului Organism și Principala Amenințare pentru Inimă",
+      author: "Dr. Cismaș Andreea",
+      date: "14 Noiembrie 2025",
+      readTime: "10",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6 italic">
+            Abordarea cardiometabolică modernă în prevenția riscului cardiovascular
+          </p>
+
+          <div className="space-y-8">
+            <p className="text-lg text-vernil-800 leading-relaxed">
+              Diabetul zaharat, în special Diabetul Zaharat de tip 2 (DZ2), nu mai este privit astăzi doar ca o tulburare a glicemiei. Conform ghidurilor internaționale actualizate (ADA 2024, EASD 2023, ESC 2024), diabetul este o boală cardiometabolică complexă, cu impact profund asupra vaselor de sânge, inimii, rinichilor, creierului și metabolismului general.
+            </p>
+
+            <p className="text-lg text-vernil-800 leading-relaxed">
+              La Clinica CordAorta Med, vedem în fiecare zi această realitate: mulți pacienți cu diabet nu mor din cauza hiperglicemiei, ci din cauza infarctului, accidentului vascular cerebral sau insuficienței cardiace — complicații care pot fi prevenite dacă boala este înțeleasă și tratată corect, la timp.
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Diabetul și inima: ce ne spun datele actuale?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Studiile recente arată clar:
+              </p>
+              <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800 mb-4">
+                <li>Persoanele cu DZ2 au un risc de 2–4 ori mai mare de infarct miocardic față de populația generală</li>
+                <li>Peste 70% dintre pacienții cu diabet mor prin boală cardiovasculară (ESC 2024)</li>
+                <li>Diabetul accelerează ateroscleroza în tot organismul, ducând la:
+                  <ul className="list-circle list-inside ml-8 mt-2 space-y-1">
+                    <li>boală coronariană</li>
+                    <li>insuficiență cardiacă</li>
+                    <li>arteriopatie periferică</li>
+                    <li>boală cerebrovasculară</li>
+                  </ul>
+                </li>
+              </ul>
+              <p className="text-lg text-vernil-800">
+                Mai mult, riscul cardiovascular începe cu ani înainte de diagnostic, deoarece inflamația cronică, rezistența la insulină și obezitatea viscerală afectează endoteliul vascular încă din stadiul de prediabet.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce vorbim despre „boala cardiometabolică"?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                În ultimii ani, medicina s-a schimbat radical: diabetul nu mai este tratat separat de obezitate, de rinichi sau de inimă.
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                Conform ADA–EASD 2024 și ESC 2024, există patru domenii care se alimentează reciproc:
+              </p>
+              <div className="space-y-4">
+                <div className="bg-vernil-50 p-4 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">1. Diabet zaharat</h4>
+                  <p className="text-vernil-800">Produce inflamație, stres oxidativ și afectare vasculară.</p>
+                </div>
+                <div className="bg-vernil-50 p-4 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">2. Obezitatea viscerală</h4>
+                  <p className="text-vernil-800">Secretă hormoni și citokine care cresc tensiunea, glicemia, rezistența la insulină și disfuncția endotelială.</p>
+                </div>
+                <div className="bg-vernil-50 p-4 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">3. Boala cronică de rinichi (BCR)</h4>
+                  <p className="text-vernil-800">Scade filtrarea substanțelor nocive, crește volumul circulant și favorizează insuficiența cardiacă.</p>
+                </div>
+                <div className="bg-vernil-50 p-4 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">4. Steatohepatita metabolică (MASH)</h4>
+                  <p className="text-vernil-800">Crește rezistența la insulină și accelerează inflamația cardiometabolică.</p>
+                </div>
+              </div>
+              <p className="text-lg text-vernil-900 font-semibold mt-4">
+                Rezultatul: O spirală care duce la înfundarea vaselor, îngroșarea inimii, insuficiență cardiacă și infarct — chiar la persoane tinere.
+              </p>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce CordAorta Med tratează DIABETUL cu o abordare cardiologică?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Pentru că inima este cel mai vulnerabil organ într-un corp afectat de diabet.
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                La CordAorta Med, urmărim modelul internațional „Heart First", recomandat de ESC și ADA:
+              </p>
+              <ul className="list-none space-y-2 text-lg text-vernil-800 mb-4">
+                <li>✔️ evaluăm riscul cardiovascular la fiecare pacient cu diabet</li>
+                <li>✔️ monitorizăm tensiunea, profilul lipidic, rinichii, ficatul, greutatea și inflamația</li>
+                <li>✔️ folosim tehnologii moderne (Holter TA/EKG, EKG, ecografie, Doppler vascular)</li>
+                <li>✔️ construim planuri multidisciplinare cu endocrinologi, cardiologi, gastroenterologie, psihologi, nutriționiști</li>
+                <li>✔️ introducem terapii moderne cu beneficii pe inimă și rinichi</li>
+              </ul>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce spune medicina modernă? Tratamentul diabetului = tratament pentru inimă
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Medicamentele recomandate ca primă linie pentru pacienții cu DZ2 LA RISC CARDIOVASCULAR ÎNALT sunt:
+              </p>
+
+              <div className="space-y-6">
+                <div className="bg-vernil-50 p-5 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-3">1️⃣ Agoniști GLP-1 (semaglutidă, tirzepatidă)</h4>
+                  <p className="text-lg text-vernil-800 mb-2 font-semibold">Beneficii demonstrate:</p>
+                  <ul className="list-disc list-inside space-y-1 text-vernil-800">
+                    <li>reduc cu 20–25% riscul de infarct și AVC</li>
+                    <li>scad semnificativ greutatea</li>
+                    <li>reduc inflamația metabolică</li>
+                    <li>protejează ficatul în MASH</li>
+                  </ul>
+                </div>
+
+                <div className="bg-vernil-50 p-5 rounded">
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-3">2️⃣ Inhibitorii SGLT2 (dapagliflozin, empagliflozin)</h4>
+                  <p className="text-lg text-vernil-800 mb-2 font-semibold">Beneficii esențiale:</p>
+                  <ul className="list-disc list-inside space-y-1 text-vernil-800">
+                    <li>reduc cu 30–35% spitalizările pentru insuficiență cardiacă</li>
+                    <li>încetinesc progresia bolii renale</li>
+                    <li>scad tensiunea și greutatea</li>
+                  </ul>
+                </div>
+              </div>
+
+              <p className="text-lg text-vernil-900 font-semibold mt-4">
+                Aceste terapii sunt medicamente cardiovasculare, nu doar antidiabetice — motiv pentru care includerea lor precoce schimbă evoluția bolii.
+              </p>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Prevenția – pilonul de bază la CordAorta Med
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                80% dintre bolile cardiovasculare la pacienții diabetici pot fi prevenite prin:
+              </p>
+
+              <div className="space-y-4">
+                <div>
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">1. Controlul greutății</h4>
+                  <p className="text-vernil-800">O scădere de 5–10% reduce riscul cardiovascular cu până la 40%.</p>
+                </div>
+
+                <div>
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">2. Alimentație cardioprotectoare</h4>
+                  <p className="text-vernil-800">Dieta mediteraneană rămâne aurul standard.</p>
+                </div>
+
+                <div>
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">3. Monitorizarea periodică</h4>
+                  <ul className="list-disc list-inside text-vernil-800 ml-4">
+                    <li>consult cardiologic complet</li>
+                    <li>ecografie cardiacă</li>
+                    <li>analize metabolice</li>
+                    <li>evaluarea rinichilor</li>
+                    <li>verificarea profilului lipidic</li>
+                    <li>control anual pentru arteriopatie periferică</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">4. Mișcare adaptată</h4>
+                  <p className="text-vernil-800">150 minute pe săptămână reduc riscul de infarct cu 30–40%.</p>
+                </div>
+
+                <div>
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">5. Renunțarea la fumat</h4>
+                  <p className="text-vernil-800">Cel mai important pas pentru protecția vaselor.</p>
+                </div>
+
+                <div>
+                  <h4 className="text-xl font-semibold text-vernil-900 mb-2">6. Control tensional și lipidic</h4>
+                  <ul className="list-disc list-inside text-vernil-800 ml-4">
+                    <li>TA &lt; 130/80 mmHg</li>
+                    <li>LDL &lt; 55 mg/dl la risc înalt (ESC 2024)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Diabetul și riscul cardiovascular: ce evaluări facem la CordAorta Med?
+              </h3>
+
+              <div className="mb-6">
+                <h4 className="text-xl font-semibold text-vernil-900 mb-3">Evaluare cardiologică integrată:</h4>
+                <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                  <li>ecografie cardiacă și Doppler vascular</li>
+                  <li>EKG / Holter EKG</li>
+                  <li>Holter TA</li>
+                  <li>analiză compoziție corporală pentru grăsimea viscerală</li>
+                  <li>evaluare funcție renală</li>
+                  <li>evaluare MASH (steatohepatita metabolică) prin ecografie și analize</li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="text-xl font-semibold text-vernil-900 mb-3">Plan terapeutic personalizat:</h4>
+                <ul className="list-disc list-inside space-y-2 text-lg text-vernil-800">
+                  <li>tratament pentru inimă</li>
+                  <li>tratament pentru rinichi</li>
+                  <li>tratament pentru glicemie</li>
+                  <li>alimentație și nutriție</li>
+                  <li>intervenție pe stil de viață</li>
+                  <li>monitorizare lunară în primele 3 luni</li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Concluzie: Diabetul nu este doar o glicemie — este un risc cardiovascular major
+              </h3>
+              <p className="text-lg mb-4">
+                La Clinica CordAorta Med, abordăm diabetul exact așa cum îl descriu ghidurile moderne — ca o boală cardiometabolică.
+              </p>
+              <p className="text-lg mb-4 font-semibold">
+                Iar misiunea noastră este clară:
+              </p>
+              <ul className="list-none space-y-2 text-lg">
+                <li>✓ să protejăm inima înainte de toate</li>
+                <li>✓ să prevenim, nu doar să tratăm</li>
+                <li>✓ să vedem omul, nu doar boala</li>
+                <li>✓ să oferim speranță, nu doar medicamente</li>
+              </ul>
+              <p className="text-xl font-display mt-6 text-center">
+                CordAorta Med – Pentru că fiecare inimă merită să trăiască în siguranță.
+              </p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 9,
+      slug: "medicina-un-mod-de-a-trai-nu-doar-o-profesie",
+      title: "Medicina – un mod de a trăi, nu doar o profesie",
+      author: "Dr. Cismaș Andreea",
+      date: "12 Octombrie 2025",
+      readTime: "4",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6 font-semibold">
+            În anul 2009, acum 16 ani, am pășit pentru prima dată pe drumul medicinei, odată cu începerea Facultății de Medicină Generală din Timișoara. Încă din copilărie am știut că vreau să fiu doctor pentru pacienți. Nu m-a atras cariera academică sau ideea de a deveni profesor universitar, ci am simțit că menirea mea este să fiu lângă oameni, să îi ascult, să îi înțeleg și să îi ajut.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            De la primele pagini studiate am pus suflet în tot ceea ce făceam. Când am ajuns în fața pacientului, am înțeles că superficialitatea nu își are locul în această profesie. Conștiința nu m-ar lăsa să trec peste detalii. Dacă nu am toate informațiile, simt că puzzle-ul medical nu este complet și nu pot merge mai departe. De aceea, pentru mine un consult nu se rezumă la o singură vizită – uneori durează mai multe zile, cu investigații și analize suplimentare, pentru ca în final să trag o concluzie corectă.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Ca medic cardiolog, am învățat să privesc omul în ansamblu. Organismul nostru nu înseamnă doar inimă, ci un întreg complex. De multe ori, pacienții care au venit pentru probleme cardiace au fost diagnosticați de mine cu afecțiuni ce țineau de alte specialități. I-am îndrumat către specialiști și suspiciunile s-au confirmat. Aceasta este dovada că medicina adevărată cere răbdare, atenție și privirea holistică a pacientului.
+          </p>
+
+          <div className="bg-vernil-50 p-6 rounded-sm border-l-4 border-vernil-600 mb-6">
+            <p className="text-lg text-vernil-800 font-semibold mb-2">🔑 Sfatul meu pentru studenții la medicină:</p>
+            <p className="text-lg text-vernil-800">
+              Faceți lucrurile temeinic și niciodată superficial. Medicina nu e o profesie pe care o practici „pe jumătate". Este nevoie de implicare totală, de responsabilitate și de empatie. Pacientul are nevoie de un medic care caută adevărul medical, care privește omul în ansamblu și care nu face compromisuri.
+            </p>
+          </div>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Pentru mine, medicina nu a fost niciodată doar o meserie. Este o formă de dăruire. Este responsabilitatea de a nu trece niciodată pe lângă suferința unui om și de a rămâne sincer cu tine însuți și cu conștiința ta.
+          </p>
+
+          <div className="bg-cream p-6 rounded-sm border-2 border-vernil-200 text-center">
+            <p className="text-xl text-vernil-900 font-display font-semibold">
+              ❤️ Medicina nu este doar o profesie. Este un mod de a trăi.
+            </p>
+          </div>
+
+          <div className="mt-8 p-6 bg-vernil-50 rounded-sm">
+            <h3 className="text-xl font-display text-vernil-900 mb-4">Programează o consultație cu Dr. Cismaș Andreea</h3>
+            <p className="text-vernil-800 mb-4">
+              Dacă dorești o abordare holistică și atentă a sănătății tale cardiovasculare, te invit să programezi o consultație. Fiecare pacient este unic și merită o evaluare completă și personalizată.
+            </p>
+            <a
+              href={getWhatsAppLink('Dr. Cismaș Andreea')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="vintage-button inline-flex items-center"
+            >
+              Programează Consultație Cardiologie
+              <svg className="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 7,
+      slug: "controlul-cardiologic-in-sarcina-ce-trebuie-sa-stii",
+      title: "Controlul cardiologic în sarcină: Ce trebuie să știi",
+      author: "Dr. Cismaș Andreea",
+      date: "16 August 2025",
+      readTime: "6",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6">
+            Sarcina este o perioadă de transformări majore pentru organismul femeii, iar inima 
+            trebuie să se adapteze la cerințele crescute ale acestei perioade speciale.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6 font-semibold">
+            Monitorizarea cardiologică în timpul sarcinii este esențială pentru sănătatea 
+            mamei și a copilului.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Modificările cardiovasculare normale în sarcină
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            În timpul sarcinii, sistemul cardiovascular suferă adaptări fiziologice importante:
+          </p>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Creșterea volumului sanguin cu 40-50%</li>
+            <li className="mb-2">Creșterea debitului cardiac cu 30-50%</li>
+            <li className="mb-2">Scăderea ușoară a tensiunii arteriale în primul și al doilea trimestru</li>
+            <li className="mb-2">Creșterea frecvenței cardiace cu 10-20 bătăi/minut</li>
+            <li className="mb-2">Modificări în poziția inimii din cauza creșterii uterului</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Când este necesară evaluarea cardiologică?
+          </h3>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h4 className="text-xl font-display text-vernil-900 mb-3">
+              Evaluare obligatorie pentru:
+            </h4>
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800">Femei cu boli cardiace cunoscute (congenitale sau dobândite)</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800">Istoric de aritmii cardiace</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800">Hipertensiune arterială preexistentă</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800">Diabet zaharat</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800">Istoric familial de boli cardiovasculare</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Simptome care impun evaluare cardiologică urgentă
+          </h3>
+
+          <div className="bg-red-50 p-6 rounded-sm mb-6">
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Dispnee severă sau care se agravează progresiv</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Dureri toracice persistente</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Palpitații intense sau prelungite</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Leșinuri sau amețeli severe</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Edem generalizat sau care apare brusc</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Scăderea toleranței la efort</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Investigații cardiologice în sarcină
+          </h3>
+
+          <div className="space-y-4 mb-6">
+            <div className="flex items-start">
+              <span className="text-2xl mr-3">🩺</span>
+              <div>
+                <p className="font-semibold text-vernil-900 mb-1">Examen clinic complet</p>
+                <p className="text-vernil-800">Auscultația cardiacă, măsurarea tensiunii arteriale, evaluarea edemelor</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-2xl mr-3">📊</span>
+              <div>
+                <p className="font-semibold text-vernil-900 mb-1">EKG (Electrocardiograma)</p>
+                <p className="text-vernil-800">Sigură în sarcină, detectează aritmiile și modificările electrice</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-2xl mr-3">🫀</span>
+              <div>
+                <p className="font-semibold text-vernil-900 mb-1">Ecocardiografia</p>
+                <p className="text-vernil-800">Investigația de elecție, complet sigură pentru mamă și făt</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-2xl mr-3">⏰</span>
+              <div>
+                <p className="font-semibold text-vernil-900 mb-1">Holter EKG/TA</p>
+                <p className="text-vernil-800">Pentru monitorizarea aritmiilor sau a tensiunii arteriale pe 24h</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Afecțiuni cardiace frecvente în sarcină
+          </h3>
+
+          <div className="space-y-6 mb-6">
+            <div className="bg-vernil-50 p-6 rounded-sm">
+              <h4 className="text-xl font-display text-vernil-900 mb-3">
+                1. Hipertensiunea arterială în sarcină
+              </h4>
+              <ul className="list-disc pl-6 text-vernil-800">
+                <li className="mb-2">Hipertensiune preexistentă</li>
+                <li className="mb-2">Hipertensiune gestațională</li>
+                <li className="mb-2">Preeclampsie/eclampsie</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-sm">
+              <h4 className="text-xl font-display text-vernil-900 mb-3">
+                2. Cardiomiopatia peripartum
+              </h4>
+              <p className="text-vernil-800">
+                Afecțiune rară dar gravă care poate apărea în ultimul trimestru sau în primele 
+                luni postpartum, caracterizată prin slăbirea funcției cardiace.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-sm">
+              <h4 className="text-xl font-display text-vernil-900 mb-3">
+                3. Aritmiile cardiace
+              </h4>
+              <p className="text-vernil-800">
+                Extrasistolele și tahicardiile supraventriculare sunt frecvente și de obicei benigne, 
+                dar necesită evaluare specializată.
+              </p>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Recomandări pentru o sarcină sănătoasă din punct de vedere cardiac
+          </h3>
+
+          <div className="bg-vernil-100 p-6 rounded-sm mb-6">
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✅</span>
+                <p className="text-vernil-800"><strong>Controale regulate</strong> cu medicul cardiolog și obstetrician</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✅</span>
+                <p className="text-vernil-800"><strong>Monitorizarea tensiunii arteriale</strong> acasă</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✅</span>
+                <p className="text-vernil-800"><strong>Activitate fizică adaptată</strong> (după recomandarea medicului)</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✅</span>
+                <p className="text-vernil-800"><strong>Alimentație echilibrată</strong> cu restricție de sare dacă este cazul</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✅</span>
+                <p className="text-vernil-800"><strong>Evitarea fumatului și alcoolului</strong></p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✅</span>
+                <p className="text-vernil-800"><strong>Administrarea corectă a medicației</strong> prescrise</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Planificarea nașterii
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Pentru femeile cu afecțiuni cardiace, planificarea nașterii trebuie făcută în colaborare 
+            între cardiolog, obstetrician și anestezist. Modalitatea de naștere (naturală sau cezariană) 
+            se decide în funcție de:
+          </p>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Tipul și severitatea afecțiunii cardiace</li>
+            <li className="mb-2">Funcția cardiacă maternă</li>
+            <li className="mb-2">Riscul pentru mamă și făt</li>
+            <li className="mb-2">Experiența echipei medicale</li>
+          </ul>
+
+          <div className="bg-yellow-50 p-6 rounded-sm mb-6">
+            <h3 className="text-xl font-display text-vernil-900 mb-4 flex items-center">
+              <span className="text-2xl mr-2">💡</span>
+              Important de reținut
+            </h3>
+            <div className="space-y-3">
+              <p className="text-vernil-800">
+                <strong>Majoritatea femeilor cu afecțiuni cardiace pot avea sarcini sigure</strong> 
+                cu monitorizare adecvată și îngrijire specializată.
+              </p>
+              <p className="text-vernil-800">
+                <strong>Consultul preconceptual</strong> este ideal pentru femeile cu boli cardiace 
+                cunoscute, pentru optimizarea tratamentului înainte de concepție.
+              </p>
+              <p className="text-vernil-800">
+                <strong>Colaborarea multidisciplinară</strong> între cardiolog, obstetrician și 
+                alți specialiști este esențială pentru rezultate optime.
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-vernil-100 p-6 rounded-sm mb-6">
+            <p className="text-lg text-vernil-900 font-semibold mb-4">
+              Clinica CordAorta Med oferă consultații cardiologice specializate pentru femei în perioada reproductivă și în timpul sarcinii.
+            </p>
+            <div className="space-y-2 text-vernil-800">
+              <p className="flex items-center">
+                <span className="mr-2">📍</span>
+                Pentru programări și consultații: <a href="tel:0742040182" className="ml-1 font-semibold hover:text-vernil-900">0742 040 182</a>
+              </p>
+              <p className="flex items-center">
+                <span className="mr-2">📧</span>
+                Email: <a href="mailto:cordaorta.med@gmail.com" className="ml-1 font-semibold hover:text-vernil-900">cordaorta.med@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div className="text-center text-vernil-800 mt-8">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="mb-1">Medic cardiolog, CordAorta Med</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru sănătatea dumneavoastră și a copilului.
+            </p>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 8,
+      slug: "investigatiile-cardiace-puzzle-ul-inimii-tale",
+      title: "Investigațiile cardiace: Puzzle-ul inimii tale",
+      author: "Dr. Cismaș Andreea",
+      date: "27 August 2025",
+      readTime: "5",
+      content: (
+        <>
+          <div className="prose prose-lg max-w-none">
+            <p className="text-xl text-vernil-800 mb-6 font-semibold">
+              Pacienții mă întreabă deseori dacă este necesar să facă și ecocardiografia, pe lângă EKG. Răspunsul meu este simplu: fiecare investigație arată altceva și doar împreună ne pot oferi imaginea completă a sănătății inimii – ca piesele unui puzzle.
+            </p>
+
+            <h2 className="text-2xl font-display text-vernil-900 mb-4 mt-8">Electrocardiograma (EKG)</h2>
+            <p className="mb-4">
+              Arată ritmul și activitatea electrică a inimii în acel moment. Este ca o fotografie rapidă – surprinde ce se întâmplă atunci, dar dacă problemele apar rar, EKG-ul poate fi normal chiar și la un pacient cu afecțiuni.
+            </p>
+
+            <h2 className="text-2xl font-display text-vernil-900 mb-4 mt-8">Ecocardiografia (Eco Doppler cardiac)</h2>
+            <p className="mb-4">
+              Este o „ecografie a inimii" care arată structura și funcția: pereți, valve, cavități, cât de bine pompează sângele. Ne ajută să depistăm malformații, boli de valve sau slăbirea mușchiului cardiac.
+            </p>
+
+            <h2 className="text-2xl font-display text-vernil-900 mb-4 mt-8">Holter EKG și Holter TA (de tensiune)</h2>
+            <p className="mb-4">
+              Monitorizează ritmul inimii și valorile tensiunii pe o perioadă mai lungă (24–72 h). În felul acesta, surprind aritmii sau variații tensionale care nu apar la o consultație obișnuită.
+            </p>
+
+            <h2 className="text-2xl font-display text-vernil-900 mb-4 mt-8">Investigații suplimentare</h2>
+            <p className="mb-4">
+              Uneori, nici aceste investigații nu sunt suficiente și trebuie să recurgem la teste suplimentare, precum:
+            </p>
+            <ul className="list-disc list-inside mb-6 space-y-2">
+              <li><strong>Test de efort</strong> – cum răspunde inima la solicitare;</li>
+              <li><strong>Angiocoronarografie</strong> – arată blocajele din arterele inimii;</li>
+              <li><strong>Ecografie transesofagiană</strong> – oferă detalii suplimentare asupra valvelor și structurilor inimii;</li>
+              <li><strong>CT sau RMN cardiac</strong> – imagini de mare precizie pentru diagnostice complexe.</li>
+            </ul>
+
+            <div className="bg-vernil-50 p-6 rounded-lg mt-8">
+              <h2 className="text-2xl font-display text-vernil-900 mb-4">✅ Concluzie</h2>
+              <p className="text-lg text-vernil-800">
+                Un singur test nu poate arăta totul. Fiecare investigație este importantă și doar prin completarea lor putem înțelege cum funcționează inima și cum o putem proteja.
+              </p>
+            </div>
+
+            <p className="mb-4">
+              Pentru o evaluare completă și personalizată a sănătății inimii dumneavoastră, vă recomand să programați o consultație cardiologică.
+            </p>
+
+            <a 
+              href={getWhatsAppLink()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="vintage-button inline-flex items-center mt-6"
+            >
+              Programează Consultație
+            </a>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 6,
+      slug: "colesterolul-crescut-ce-trebuie-sa-stii-despre-hipercolesterolemie",
+      title: "Colesterolul crescut: Ce trebuie să știi despre hipercolesterolemie",
+      author: "Dr. Cismaș Andreea",
+      date: "22 Iulie 2025",
+      readTime: "5",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6">
+            Colesterolul este o substanță esențială pentru organism. Fără el, nu am putea produce hormoni, 
+            vitamina D sau membranele celulelor.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6 font-semibold">
+            Dar atunci când valorile colesterolului „rău" (LDL) sunt prea mari, apare un pericol tăcut: 
+            riscul crescut de infarct și accident vascular cerebral.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Tipuri de hipercolesterolemie:
+          </h3>
+
+          <h4 className="text-xl font-display text-vernil-900 mb-3">
+            1. Hipercolesterolemia esențială (primară)
+          </h4>
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Cea mai frecventă formă, cauzată de moștenirea genetică și stilul de viață.</li>
+            <li className="mb-2">Apare frecvent după 40-50 de ani.</li>
+          </ul>
+
+          <h4 className="text-xl font-display text-vernil-900 mb-3">
+            2. Hipercolesterolemia familială
+          </h4>
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Determinată de o mutație genetică clară care afectează eliminarea colesterolului LDL.</li>
+            <li className="mb-2">Colesterol foarte mare încă din copilărie sau adolescență.</li>
+            <li className="mb-2">Istoric familial de infarct precoce, xantoame.</li>
+          </ul>
+
+          <h4 className="text-xl font-display text-vernil-900 mb-3">
+            3. Hipercolesterolemia secundară
+          </h4>
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Apare din cauza altor boli (hipotiroidism, diabet, boala renală) sau medicamente.</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            De ce este periculos colesterolul crescut?
+          </h3>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Formează plăci de aterom în vasele de sânge.</li>
+            <li className="mb-2">Crește riscul de infarct, accident vascular cerebral și complicații cardiovasculare.</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Tratamentul este esențial!
+          </h3>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800">Scade riscul de infarct sau accident vascular.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800">Îmbunătățește calitatea vieții.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800">Oprește progresia bolii.</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Ce presupune tratamentul?
+          </h3>
+
+          <div className="space-y-4 mb-6">
+            <div className="flex items-start">
+              <span className="text-2xl mr-3">🥗</span>
+              <div>
+                <p className="font-semibold text-vernil-900 mb-1">1. Regim alimentar sănătos:</p>
+                <p className="text-vernil-800">mai puține grăsimi animale, mai multe fibre.</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-2xl mr-3">🏃</span>
+              <div>
+                <p className="font-semibold text-vernil-900 mb-1">2. Mișcare regulată:</p>
+                <p className="text-vernil-800">minim 30 de minute pe zi.</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-2xl mr-3">💊</span>
+              <div>
+                <p className="font-semibold text-vernil-900 mb-1">3. Medicamente:</p>
+                <p className="text-vernil-800">statine, ezetimib, inhibitori PCSK9.</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-2xl mr-3">🩺</span>
+              <div>
+                <p className="font-semibold text-vernil-900 mb-1">4. Controlul bolilor asociate:</p>
+                <p className="text-vernil-800">diabet, hipertensiune, obezitate.</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-yellow-50 p-6 rounded-sm mb-6">
+            <h3 className="text-xl font-display text-vernil-900 mb-4 flex items-center">
+              <span className="text-2xl mr-2">⚠️</span>
+              Atenție!
+            </h3>
+            <p className="text-vernil-800 mb-4">
+              Valorile de colesterol „normal" nu sunt aceleași pentru toți pacienții. În funcție de riscul fiecăruia, 
+              medicul poate recomanda scăderea colesterolului la valori mult mai mici decât cele din analizele standard.
+            </p>
+            <p className="text-vernil-800">
+              Persoanele cu afecțiuni cardiace, diabet sau factori multipli de risc au nevoie de un control 
+              mult mai strict al colesterolului LDL.
+            </p>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            De reținut:
+          </h3>
+
+          <div className="bg-vernil-100 p-6 rounded-sm mb-6">
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3">📌</span>
+                <p className="text-vernil-800 font-semibold">Hipercolesterolemia NU doare, dar face rău în tăcere.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">📌</span>
+                <p className="text-vernil-800 font-semibold">Poți avea colesterol mare chiar dacă ești slab sau faci sport.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">📌</span>
+                <p className="text-vernil-800 font-semibold">Tratamentul scade riscul de infarct sau AVC cu până la 50%.</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-vernil-100 p-6 rounded-sm mb-6">
+            <p className="text-lg text-vernil-900 font-semibold mb-4">
+              Clinica CordAorta Med oferă evaluare completă a profilului lipidic și managementul hipercolesterolemiei.
+            </p>
+            <div className="space-y-2 text-vernil-800">
+              <p className="flex items-center">
+                <span className="mr-2">📍</span>
+                Pentru programări și consultații: <a href="tel:0742040182" className="ml-1 font-semibold hover:text-vernil-900">0742 040 182</a>
+              </p>
+              <p className="flex items-center">
+                <span className="mr-2">📧</span>
+                Email: <a href="mailto:cordaorta.med@gmail.com" className="ml-1 font-semibold hover:text-vernil-900">cordaorta.med@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div className="text-center text-vernil-800 mt-8">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="mb-1">Medic cardiolog, CordAorta Med</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru sănătatea dumneavoastră.
+            </p>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 5,
+      slug: "caldura-tensiunea-si-picioarele-umflate",
+      title: "Căldura, tensiunea și picioarele umflate – ce se întâmplă vara cu circulația noastră?",
+      author: "Dr. Cismaș Andreea",
+      date: "5 Iulie 2025",
+      readTime: "4",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6 font-semibold">
+            Vara vine cu soare, vacanțe… și foarte multe telefoane de la pacienți care spun același lucru:
+          </p>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <div className="space-y-2 text-lg text-vernil-800">
+              <p>„Mi s-au umflat picioarele!"</p>
+              <p>„Simt că mi se înmoaie genunchii!"</p>
+              <p>„Îmi scade tensiunea și nu știu de ce."</p>
+            </div>
+          </div>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Toate aceste simptome sunt efecte firești ale căldurii excesive asupra sistemului nostru 
+            circulator. Iată ce se întâmplă în corp:
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            1. Vasodilatația – când vasele „se relaxează" prea mult
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            În zilele toride, corpul nostru încearcă să elimine căldura în exces. Pentru asta, vasele de 
+            sânge se dilată (vasodilatație) – un mecanism normal, care ajută la reglarea temperaturii.
+          </p>
+
+          <h4 className="text-xl font-display text-vernil-900 mb-3">Ce înseamnă pentru noi?</h4>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Tensiunea arterială poate scădea (uneori brusc), mai ales la cei care deja iau tratament antihipertensiv.</li>
+            <li className="mb-2">Circulația sângelui încetinește în zonele declive (picioare), iar lichidul se acumulează în țesuturi. Așa apar edemele – glezne umflate, senzația de greutate sau „picioare ca de plumb."</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            2. Tratamentul pentru tensiune: atenție vara!
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            Dacă iei medicamente pentru hipertensiune (diuretice, betablocante, blocante de calciu, 
+            etc.), efectul combinat cu vasodilatația produsă de căldură poate duce la:
+          </p>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">tensiuni prea mici,</li>
+            <li className="mb-2">amețeli,</li>
+            <li className="mb-2">slăbiciune,</li>
+            <li className="mb-2">risc crescut de leșin.</li>
+          </ul>
+
+          <p className="text-lg text-vernil-800 mb-6 font-semibold">
+            Uneori, e nevoie de ajustarea dozelor pe timpul verii – dar acest lucru se face doar 
+            împreună cu medicul, nu din proprie inițiativă.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            3. Cum prevenim edemele și disconfortul vascular?
+          </h3>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800"><strong>Hidratează-te corect</strong> – 1,5–2,5 litri de apă pe zi.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800"><strong>Evită expunerea prelungită la soare.</strong></p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800"><strong>Ține picioarele ridicate</strong> 10–15 minute seara.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800"><strong>Fă mișcare ușoară</strong> – mers pe jos, pedalat, exerciții circulatorii.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800"><strong>Poartă haine și încălțăminte</strong> comode și lejere.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800"><strong>Poți folosi geluri răcoritoare,</strong> comprese cu apă rece sau dușuri alternative (cald-rece).</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800"><strong>Evită statul prelungit</strong> în picioare sau pe scaun.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">✔️</span>
+                <p className="text-vernil-800"><strong>Uneori, pot ajuta ciorapii compresivi ușori</strong> (la recomandarea medicului).</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Când trebuie să te adresezi medicului?
+          </h3>
+
+          <div className="bg-red-50 p-6 rounded-sm mb-6">
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Dacă umflăturile sunt asimetrice (un singur picior), dureroase, roșii sau calde.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Dacă ai amețeli persistente, leșinuri sau bătăi neregulate ale inimii.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Dacă tensiunea scade sub 100/60 mmHg și apar simptome.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">⚠️</span>
+                <p className="text-red-800">Dacă ai insuficiență cardiacă sau boală vasculară și simptomele se agravează.</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            🏥 La CordAorta Med, te așteptăm cu răbdare și răcoare
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Vara nu ne ia prin surprindere. Suntem aici pentru a adapta tratamentele, a verifica starea 
+            inimii tale și a te ajuta să treci cu bine de lunile fierbinți.
+          </p>
+
+          <p className="text-xl font-display text-vernil-900 text-center mb-6">
+            Pentru că sănătatea circulației tale nu ia concediu – și nici noi.
+          </p>
+
+          <div className="bg-vernil-100 p-6 rounded-sm mb-6">
+            <p className="text-lg text-vernil-900 font-semibold mb-4">
+              Clinica CordAorta Med oferă consultații cardiologice și monitorizare adaptată sezonului.
+            </p>
+            <div className="space-y-2 text-vernil-800">
+              <p className="flex items-center">
+                <span className="mr-2">📍</span>
+                Pentru programări și consultații: <a href="tel:0742040182" className="ml-1 font-semibold hover:text-vernil-900">0742 040 182</a>
+              </p>
+              <p className="flex items-center">
+                <span className="mr-2">📧</span>
+                Email: <a href="mailto:cordaorta.med@gmail.com" className="ml-1 font-semibold hover:text-vernil-900">cordaorta.med@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div className="text-center text-vernil-800 mt-8">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="mb-1">Medic cardiolog, CordAorta Med</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru sănătatea dumneavoastră.
+            </p>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 4,
+      slug: "obezitatea-si-sindromul-de-apnee-in-somn",
+      title: "Obezitatea și Sindromul de Apnee în Somn",
+      author: "Dr. Cismaș Andreea",
+      date: "25 Iunie 2025",
+      readTime: "5",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6 font-semibold">
+            Un cerc vicios care afectează inima, creierul și viața de zi cu zi
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Ce este sindromul de apnee în somn?
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            Sindromul de apnee în somn (SAS) este o tulburare respiratorie caracterizată prin pauze 
+            repetate în respirație în timpul somnului, care durează cel puțin 10 secunde și apar de 
+            minimum 5 ori pe oră.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Cea mai frecventă formă este apneea obstructivă de somn (AOS), cauzată de colapsul 
+            țesuturilor din gât care blochează temporar căile respiratorii.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            De ce obezitatea crește riscul?
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            Obezitatea este principalul factor de risc pentru sindromul de apnee în somn. Iată de ce:
+          </p>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Țesutul gras în exces din jurul gâtului și limbii îngustează căile respiratorii.</li>
+            <li className="mb-2">Grăsimea abdominală afectează respirația în timpul somnului, crescând presiunea asupra diafragmei.</li>
+            <li className="mb-2">Obezitatea este frecvent asociată cu inflamație cronică, ceea ce reduce tonusul muscular și agravează colapsul căilor aeriene în timpul somnului.</li>
+          </ul>
+
+          <p className="text-lg text-vernil-800 mb-6 font-semibold">
+            Peste 70% dintre pacienții cu apnee de somn au un indice de masă corporală (IMC) crescut.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Simptomele tipice:
+          </h3>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Sforăit zgomotos și pauze în respirație observate de partener</li>
+            <li className="mb-2">Somn neodihnitor, treziri frecvente</li>
+            <li className="mb-2">Greață matinală, gură uscată</li>
+            <li className="mb-2">Somnolență excesivă în timpul zilei</li>
+            <li className="mb-2">Dificultăți de concentrare, iritabilitate</li>
+            <li className="mb-2">Scăderea libidoului și depresie</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Complicații grave dacă nu este tratată:
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            SAS netratat are consecințe grave asupra sănătății:
+          </p>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <div className="space-y-4">
+              <div className="flex items-start">
+                <span className="text-2xl mr-3">🫀</span>
+                <div>
+                  <p className="font-semibold text-vernil-900 mb-1">Cardiovasculare:</p>
+                  <p className="text-vernil-800">hipertensiune arterială rezistentă, insuficiență cardiacă, fibrilație atrială, infarct miocardic, accident vascular cerebral.</p>
+                </div>
+              </div>
+              <div className="flex items-start">
+                <span className="text-2xl mr-3">🧠</span>
+                <div>
+                  <p className="font-semibold text-vernil-900 mb-1">Cognitive:</p>
+                  <p className="text-vernil-800">tulburări de memorie, concentrare, risc crescut de accidente rutiere sau de muncă.</p>
+                </div>
+              </div>
+              <div className="flex items-start">
+                <span className="text-2xl mr-3">⚠️</span>
+                <div>
+                  <p className="font-semibold text-vernil-900 mb-1">Risc de moarte subită:</p>
+                  <p className="text-vernil-800">în special în somn, din cauza hipoxiei prelungite și a aritmiilor severe.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Cum diagnosticăm?
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            Diagnosticul se stabilește prin poligrafie respiratorie nocturnă sau polisomnografie completă, 
+            investigații care măsoară:
+          </p>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">fluxul respirator</li>
+            <li className="mb-2">saturația cu oxigen</li>
+            <li className="mb-2">mișcările toracice și abdominale</li>
+            <li className="mb-2">frecvența cardiacă</li>
+            <li className="mb-2">eventualele treziri din somn</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Tratamentul corect salvează vieți
+          </h3>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800"><strong>Scăderea în greutate</strong> – chiar și o reducere de 10% din greutatea corporală poate îmbunătăți semnificativ simptomele.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800"><strong>CPAP (Continuous Positive Airway Pressure)</strong> – dispozitiv care menține căile respiratorii deschise în timpul somnului.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800"><strong>Tratamentul comorbidităților:</strong> HTA, diabet, dislipidemie etc.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3">🔹</span>
+                <p className="text-vernil-800"><strong>Educație privind igiena somnului,</strong> evitarea alcoolului și a sedativelor.</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Concluzie
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Obezitatea și sindromul de apnee în somn sunt strâns legate și creează un cerc vicios care 
+            afectează întreaga sănătate: metabolică, cardiovasculară, psihică. Diagnosticul precoce și 
+            tratamentul personalizat pot preveni complicații severe și pot îmbunătăți semnificativ 
+            calitatea vieții.
+          </p>
+
+          <div className="bg-vernil-100 p-6 rounded-sm mb-6">
+            <p className="text-lg text-vernil-900 font-semibold mb-4">
+              Clinica CordAorta Med oferă evaluare completă pentru apneea de somn și managementul obezității asociate.
+            </p>
+            <div className="space-y-2 text-vernil-800">
+              <p className="flex items-center">
+                <span className="mr-2">📍</span>
+                Pentru programări și consultații: <a href="tel:0742040182" className="ml-1 font-semibold hover:text-vernil-900">0742 040 182</a>
+              </p>
+              <p className="flex items-center">
+                <span className="mr-2">📧</span>
+                Email: <a href="mailto:cordaorta.med@gmail.com" className="ml-1 font-semibold hover:text-vernil-900">cordaorta.med@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-gray-50 p-6 rounded-sm">
+            <h4 className="text-lg font-display text-vernil-900 mb-4">Referințe:</h4>
+            <div className="space-y-2 text-sm text-vernil-700">
+              <p>1. AASM Clinical Practice Guideline for the Treatment of Obstructive Sleep Apnea in Adults - <a href="https://jcsm.aasm.org" target="_blank" rel="noopener noreferrer" className="text-vernil-800 hover:text-vernil-900">jcsm.aasm.org</a></p>
+              <p>2. ESC Guidelines on Cardiovascular Disease Prevention in Clinical Practice (2021) - <a href="https://academic.oup.com/eurheartj" target="_blank" rel="noopener noreferrer" className="text-vernil-800 hover:text-vernil-900">academic.oup.com/eurheartj</a></p>
+              <p>3. ERS/ESRS Clinical Practice Guideline on Diagnosis and Treatment of Obstructive Sleep Apnea - <a href="https://erj.ersjournals.com" target="_blank" rel="noopener noreferrer" className="text-vernil-800 hover:text-vernil-900">erj.ersjournals.com</a></p>
+              <p>4. ACP Clinical Guidelines – Diagnosis of Obstructive Sleep Apnea in Adults - <a href="https://www.acpjournals.org" target="_blank" rel="noopener noreferrer" className="text-vernil-800 hover:text-vernil-900">acpjournals.org</a></p>
+              <p>5. NICE Guideline NG202 – OSAHS and Obesity Hypoventilation Syndrome - <a href="https://www.nice.org.uk/guidance/ng202" target="_blank" rel="noopener noreferrer" className="text-vernil-800 hover:text-vernil-900">nice.org.uk/guidance/ng202</a></p>
+            </div>
+          </div>
+
+          <div className="text-center text-vernil-800 mt-8">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="mb-1">CordAorta Med</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru sănătatea dumneavoastră.
+            </p>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 3,
+      slug: "palpitatiile-ce-sunt-si-de-ce-nu-trebuie-ignorate",
+      title: "Palpitațiile – Ce sunt și de ce nu trebuie ignorate",
+      author: "Dr. Cismaș Andreea",
+      date: "20 Aprilie 2025",
+      readTime: "3",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6">
+            Inima ta bate prea repede? Simți că „o ia la galop", sare peste bătăi sau bate neregulat?
+            Aceste senzații, cunoscute sub numele de palpitații, sunt un simptom frecvent și pot avea
+            cauze foarte variate – unele complet benigne, altele care necesită tratament și monitorizare
+            atentă.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Ce se ascunde în spatele palpitațiilor?
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            Palpitațiile pot fi semnul unor:
+          </p>
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Extrasistole – bătăi suplimentare care apar ocazional și sunt adesea inofensive;</li>
+            <li className="mb-2">Tahicardii supraventriculare – ritmuri rapide care pornesc din camerele superioare ale inimii;</li>
+            <li className="mb-2">Flutter atrial sau fibrilație atrială – tulburări de ritm care pot crește riscul de accident vascular cerebral;</li>
+            <li className="mb-2">Alte aritmii - ventriculare, care pot fi periculoase dacă nu sunt diagnosticate și tratate la timp.</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            EKG-ul în cabinet nu este întotdeauna suficient!
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            În timpul consultației, dacă palpitațiile nu apar chiar atunci, un EKG obișnuit poate ieși
+            perfect normal. De aceea, pentru un diagnostic corect, este esențială o monitorizare Holter
+            EKG de 24 de ore – un test care înregistrează activitatea electrică a inimii pe parcursul unei
+            zile întregi, surprinzând episoadele reale de aritmie atunci când acestea apar.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Monitorizarea Holter este:
+          </h3>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Ușor de realizat (doar aplicarea unor electrozi și purtarea unui mic dispozitiv);</li>
+            <li className="mb-2">Decontată de CAS în cadrul Clinicii CordAorta Med, pentru pacienții asigurați.</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Nu amâna!
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Dacă ai palpitații, vino la un consult cardiologic complet – îți putem oferi o evaluare
+            corectă, investigații moderne și, dacă e nevoie, tratamentul potrivit.
+          </p>
+
+          <p className="text-xl font-display text-vernil-900 text-center mb-6">
+            Te așteptăm cu inima deschisă la Clinica CordAorta!
+          </p>
+
+          <div className="text-center text-vernil-800">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="mb-1">CordAorta Med</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru inima ta.
+            </p>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 2,
+      slug: "holterul-de-tensiune-arteriala",
+      title: "Holterul de Tensiune Arterială – Ce îți spune inima ta în tăcere, în 24 de ore!",
+      author: "Dr. Cismaș Andreea",
+      date: "15 Aprilie 2025",
+      readTime: "4",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6">
+            Dușmanul tăcut nu doarme niciodată… Hipertensiunea arterială poate acționa în tăcere, 
+            chiar și în somn, fără să-ți dea semne. Dar noi o putem depista la timp!
+          </p>
+
+          <div className="aspect-w-16 aspect-h-9 mb-6">
+            <iframe
+              src="https://player.vimeo.com/video/1075856025?h=528abb7c0a"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowFullScreen
+              className="w-full h-[400px] rounded-sm"
+              title="Holter TA Video"
+            ></iframe>
+          </div>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Tensiunea arterială poate părea „în limite normale" la un consult de rutină, dar asta 
+            nu înseamnă neapărat că este și stabilă pe parcursul întregii zile. Aici intervine un 
+            instrument extrem de valoros în medicina cardiologică: monitorizarea tensiunii arteriale 
+            pe 24 de ore, cunoscută și sub numele de Holter TA.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            De ce este important Holterul TA?
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Tensiunea arterială nu este statică. Ea se modifică în funcție de activitățile zilnice, 
+            starea emoțională, somn, stres, efort fizic. Prin urmare, o singură măsurătoare în cabinet 
+            nu oferă întotdeauna imaginea completă.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Holterul TA înregistrează tensiunea la intervale regulate, pe tot parcursul unei zile și 
+            nopți, oferind un profil detaliat al variațiilor tensionale.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-4">Este singura metodă care ne arată:</p>
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Dacă ai valori tensionale crescute pe timpul nopții, în somn, fără să simți nimic.</li>
+            <li className="mb-2">Dacă apar creșteri bruște de tensiune în anumite momente ale zilei (de exemplu, dimineața devreme – risc crescut pentru AVC și infarct).</li>
+            <li className="mb-2">Dacă tensiunea ta „normală" din cabinet e de fapt mascată de valori crescute acasă (hipertensiune mascată).</li>
+            <li className="mb-2">Dacă suferi de hipertensiune de halat alb – tensiune crescută doar când te afli în cabinetul medicului, dar normală acasă.</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Hipertensiunea nocturnă – dușmanul nevăzut!
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Mulți pacienți dorm prost, au insomnii sau se trezesc obosiți, fără să bănuiască că în 
+            timpul somnului, tensiunea lor arterială urcă în mod periculos. De cele mai multe ori, 
+            nici nu simt nimic.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Holterul TA este singura metodă care poate detecta aceste valori crescute pe timpul 
+            nopții – valori care pot afecta în timp inima, creierul, rinichii, ochii și toate 
+            vasele de sânge.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Când este recomandat Holterul TA?
+          </h3>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Dacă ai deja un diagnostic de hipertensiune și tratamentul pare să nu funcționeze optim.</li>
+            <li className="mb-2">Dacă ai simptome neclare: dureri de cap, oboseală, insomnii, palpitații.</li>
+            <li className="mb-2">Dacă ai factori de risc: fumat, colesterol crescut, diabet, istoric familial.</li>
+            <li className="mb-2">Dacă vrei pur și simplu să știi cum funcționează inima ta pe parcursul unei zile și nopți.</li>
+          </ul>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Holter TA pe 24H – simplu, accesibil, decontat!
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Monitorizare TA pe 24H – cu aparatură de ultimă generație, decontată de CAS, fără niciun 
+            cost pentru tine! Tot ce ai nevoie este un bilet de trimitere către specialitatea Cardiologie.
+          </p>
+
+          <p className="text-xl font-display text-vernil-900 text-center mb-6">
+            Vino pentru o prevenție optimă și un tratament personalizat!
+          </p>
+
+          <p className="text-xl font-display text-vernil-900 text-center mb-6">
+            Programează-te și ai grijă de inima ta, așa cum merită!
+          </p>
+
+          <div className="text-center text-vernil-800">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="mb-1">CordAorta Med</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru inima ta.
+            </p>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 1,
+      slug: "dusmanul-tacut-hipertensiunea-arteriala",
+      title: "Dușmanul tăcut: Hipertensiunea arterială",
+      author: "Dr. Cismaș Andreea",
+      date: "10 Aprilie 2025",
+      readTime: "3",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6">
+            Hipertensiunea arterială este una dintre cele mai răspândite afecțiuni ale secolului nostru. 
+            O numim „dușmanul tăcut" pentru că, în multe cazuri, nu provoacă niciun simptom până când 
+            nu apar complicații grave: infarctul miocardic, accidentul vascular cerebral, insuficiența 
+            renală sau alte probleme cardiovasculare.
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Mulți pacienți diagnosticați și aflați sub tratament antihipertensiv consideră că, dacă 
+            se simt bine, tensiunea lor este sub control și nu mai au nevoie de monitorizare regulată. 
+            Adevărul este exact invers.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            De ce este periculos să ne bazăm doar pe cum ne simțim?
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Organismul și, mai ales, creierul nostru au capacitatea de a se adapta treptat la valori 
+            crescute ale tensiunii arteriale. Astfel, chiar și atunci când aceasta depășește limitele 
+            normale, e posibil să nu mai resimțim dureri de cap, amețeli sau alte simptome. Acest 
+            fenomen creează o falsă senzație de siguranță și ne expune unui risc tăcut, dar real.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Ce este de făcut?
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            Drag pacient, dacă ai fost diagnosticat cu hipertensiune arterială, este esențial să-ți 
+            monitorizezi tensiunea și pulsul în mod constant. Îți recomand să faci acest lucru:
+          </p>
+
+          <ul className="list-disc pl-6 mb-6 text-lg text-vernil-800">
+            <li className="mb-2">Dimineața, la trezire, înainte de a lua tratamentul;</li>
+            <li className="mb-2">Seara, înainte de culcare.</li>
+          </ul>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Ideal, măcar o dată pe săptămână în ambele momente. Notează valorile și adu-le cu tine 
+            la controalele medicale. Aceste date ne oferă o imagine mult mai clară asupra eficienței 
+            tratamentului și ne ajută să prevenim complicații.
+          </p>
+
+          <p className="text-xl font-display text-vernil-900 text-center mb-6">
+            Pentru că fiecare bătaie de inimă contează!
+          </p>
+
+          <div className="text-center text-vernil-800">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="mb-1">CordAorta Med</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru inima ta.
+            </p>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 10,
+      slug: "anxietatea-generalizata-fara-panica",
+      title: "Hai să vorbim despre anxietatea generalizată… fără să ne panicăm!",
+      author: "Dr. Cismaș Andreea",
+      date: "15 Octombrie 2025",
+      readTime: "5",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6">
+            Salut! Dacă ai ajuns aici, probabil că anxietatea nu-ți este deloc străină. Și, crede-mă, nu ești singur: anxietatea generalizată e ca un musafir care vine fără invitație și parcă nu vrea să plece. Dar vestea bună? Se poate gestiona, chiar și fără să devii un guru al meditației sau să-ți petreci zile întregi în sală. Hai să facem o tură ghidată prin lumea anxietății generalizate, cu zâmbetul pe buze.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Ce este anxietatea generalizată (TAG)?
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Tulburarea de anxietate generalizată, prescurtat TAG, e atunci când mintea ta pare să fie mereu în modul „alertă maximă", chiar și când nu există vreun pericol real. E ca și cum ai avea o notificare permanentă în creier: „Fii atent!", „Ceva rău s-ar putea întâmpla!".
+          </p>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Nu e doar o stare de neliniște temporară – anxietatea generalizată este persistentă și afectează viața de zi cu zi, de la somn la muncă și relații.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Criterii de diagnostic (DSM-5 style, dar pe înțelesul tuturor)
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            Ca să spunem „Da, e TAG", specialiștii caută câteva lucruri esențiale:
+          </p>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <div className="space-y-3">
+              <div className="flex items-start">
+                <span className="text-lg mr-3 font-semibold">1.</span>
+                <p className="text-vernil-800"><strong>Grijile excesive și greu de controlat</strong> – pentru multe lucruri, chiar și mărunte.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3 font-semibold">2.</span>
+                <p className="text-vernil-800"><strong>Persistența anxietății</strong> – mai mult de 6 luni.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3 font-semibold">3.</span>
+                <p className="text-vernil-800"><strong>Simptome fizice</strong> – tensiune musculară, oboseală, iritabilitate, dificultăți de concentrare, tulburări de somn.</p>
+              </div>
+              <div className="flex items-start">
+                <span className="text-lg mr-3 font-semibold">4.</span>
+                <p className="text-vernil-800"><strong>Impact asupra vieții</strong> – anxietatea interferează cu muncă, școală, relații sau activități sociale.</p>
+              </div>
+            </div>
+          </div>
+
+          <p className="text-lg text-vernil-800 mb-6">
+            Dacă mai multe din acestea sunt prezente, ar fi momentul să consulți un psiholog sau psihiatru.
+          </p>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Tehnici de autogestionare pe care le poți folosi zi de zi
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            Anxietatea generalizată nu dispare peste noapte, dar există strategii simple care fac viața mai ușoară:
+          </p>
+
+          <div className="space-y-4 mb-6">
+            <div className="flex items-start">
+              <span className="text-lg mr-3 font-semibold">1.</span>
+              <div>
+                <p className="text-vernil-800"><strong>Respirația conștientă</strong> – inspiră 4 secunde, ține 4, expiră 6. Simplu, eficient și rapid.</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-lg mr-3 font-semibold">2.</span>
+              <div>
+                <p className="text-vernil-800"><strong>Jurnalul grijilor</strong> – scrie-ți grijile și apoi evaluează probabilitatea lor reală (spoiler: multe sunt exagerări).</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-lg mr-3 font-semibold">3.</span>
+              <div>
+                <p className="text-vernil-800"><strong>Rutine de relaxare</strong> – plimbări, muzică, hobby-uri. Anxietatea adoră plictiseala și lipsa de relaxare.</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-lg mr-3 font-semibold">4.</span>
+              <div>
+                <p className="text-vernil-800"><strong>Tehnica „STOP"</strong> – S: Stop, T: Take a breath, O: Observe, P: Proceed. O metodă rapidă de reset mental.</p>
+              </div>
+            </div>
+            <div className="flex items-start">
+              <span className="text-lg mr-3 font-semibold">5.</span>
+              <div>
+                <p className="text-vernil-800"><strong>Mindfulness</strong> – nu trebuie să devii guru, ci doar să observi ce simți fără să te judeci.</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 className="text-2xl font-display text-vernil-900 mb-4">
+            Și cât despre tratamentul medicamentos
+          </h3>
+
+          <p className="text-lg text-vernil-800 mb-4">
+            În unele cazuri, când anxietatea devine copleșitoare sau nu răspunde la terapie, medicul poate recomanda medicamente. Cele mai frecvent utilizate sunt:
+          </p>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <ul className="space-y-2 text-vernil-800">
+              <li className="flex items-start">
+                <span className="mr-2">•</span>
+                <span><strong>ISRS (inhibitori selectivi ai recaptării serotoninei)</strong> – de obicei primele opțiuni.</span>
+              </li>
+              <li className="flex items-start">
+                <span className="mr-2">•</span>
+                <span><strong>SNRI (inhibitori ai recaptării serotoninei și norepinefrinei)</strong> – alternative bune dacă ISRS nu sunt suficienți.</span>
+              </li>
+              <li className="flex items-start">
+                <span className="mr-2">•</span>
+                <span><strong>Benzodiazepine</strong> – doar pe termen scurt, pentru situații acute, pentru că pot crea dependență.</span>
+              </li>
+            </ul>
+          </div>
+
+          <p className="text-lg text-vernil-800 mb-6 font-semibold">
+            Important: tratamentul trebuie prescris și monitorizat de un medic psihiatru.
+          </p>
+
+          <div className="bg-vernil-100 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">Concluzie</h3>
+            <p className="text-lg text-vernil-800">
+              Anxietatea generalizată poate fi obositoare și uneori frustrantă, dar cu instrumentele potrivite – CBT, tehnici de autogestionare și, dacă e nevoie, medicație – se poate ține sub control. Și, da, poți să râzi în timp ce faci asta! Pentru că, în fond, mintea ta anxioasă are nevoie și de un pic de umor pentru a-și lua pauza.
+            </p>
+          </div>
+
+          <div className="text-center text-vernil-800 mt-8">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru sănătatea dumneavoastră.
+            </p>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 11,
+      slug: "mituri-si-minciuni-despre-psihiatrie",
+      title: "Top 10 mituri și minciuni despre psihiatrie",
+      author: "Dr. Cismaș Andreea",
+      date: "18 Octombrie 2025",
+      readTime: "6",
+      content: (
+        <>
+          <p className="text-lg text-vernil-800 mb-6 font-semibold italic">
+            (sau cum să nu-ți fie frică de doctorul care îți liniștește neuronii)
+          </p>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              🧩 1. „Dacă merg la psihiatru, înseamnă că sunt nebun."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Hai să ne înțelegem: dacă mergi la stomatolog, ești cariat, nu „stricat la cap". Psihiatrul e medicul creierului emoțional. Așa cum inima are cardiologul ei, și mintea are psihiatrul.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: A merge la psihiatru înseamnă că vrei să ai grijă de tine, nu că ai pierdut busola.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              💊 2. „Medicamentele te transformă într-un zombie."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Ah, clasicul mit al pastilei care te face să vorbești rar și să privești în gol. Realitatea? Un tratament corect te ajută să revii la tine, nu să te pierzi.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: Efectele adverse pot apărea, dar sunt temporare și ajustabile. Scopul tratamentului e să te stabilizeze, nu să te anuleze.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              🔮 3. „Antidepresivele dau dependență."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Nu, nu sunt bomboane magice, dar nici droguri. Dependența reală e emoțională: de binele pe care îl simți când te echilibrezi.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: Antidepresivele NU dau dependență. Se scad treptat, sub supravegherea medicului, tocmai pentru a evita disconfortul la întrerupere.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              🧠 4. „Psihiatrul doar dă pastile, nu te ascultă."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Depinde la ce psihiatrul mergi, dar cei buni știu că relația terapeutică contează. Mulți lucrează mână în mână cu psihoterapeuți.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: Psihiatria modernă e integrativă – combină medicația cu psihoterapia, educația emoțională și stilul de viață sănătos.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              🚨 5. „Dacă iau medicamente, trebuie să le iau toată viața."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Fals. Unele tratamente sunt de câteva luni, altele mai lungi, dar nu sunt condamnări pe viață.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: Durata depinde de afecțiune, răspunsul organismului și stabilitatea pacientului. Obiectivul e mereu autonomia, nu dependența.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              👀 6. „Oamenii puternici nu au nevoie de psihiatru."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Oamenii puternici tocmai de aceea cer ajutor când au nevoie.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: A cere sprijin e un semn de maturitate psihologică, nu de slăbiciune. „Supereroii" care ignoră sănătatea mintală ajung epuizați, nu invincibili.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              📺 7. „Psihiatria e doar pentru cazuri grave."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Depresia, anxietatea, atacurile de panică, burnout-ul – toate pot beneficia de evaluare psihiatrică.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: Cu cât mergi mai devreme, cu atât tratamentul e mai scurt și recuperarea mai rapidă.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              🕵️‍♀️ 8. „Psihiatrul o să mă bage în spital."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Nu, psihiatrul nu are o butonieră secretă care deschide porțile spitalului de „nebuni" (nebunii sunt oricum afara - in cabinet si in spital, avem doar bolnavi).
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: Internarea e rară și doar pentru situații severe sau de siguranță (de exemplu, risc suicidar). Majoritatea cazurilor se tratează ambulatoriu.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              💬 9. „Dacă iau pastile, nu mai sunt eu însumi."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Adevărul e fix invers: devii din nou tu – fără bruma aia de anxietate, tristețe sau haos care îți lua tot aerul.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: Tratamentul restabilește echilibrul chimic care îți permite să gândești și să simți clar.
+            </p>
+          </div>
+
+          <div className="bg-vernil-50 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">
+              🌱 10. „Psihiatria e doar despre chimie, nu despre suflet."
+            </h3>
+            <p className="text-lg text-vernil-800 mb-4">
+              Minciună clasică. Un psihiatru bun știe că omul nu e doar un creier cu serotonină, ci o ființă întreagă – cu povești, traume și sensuri.
+            </p>
+            <p className="text-vernil-900 font-semibold">
+              👉 Adevărul: Psihiatria modernă e holistică: corp, minte, emoții, relații, stil de viață – toate contează.
+            </p>
+          </div>
+
+          <div className="bg-vernil-100 p-6 rounded-sm mb-6">
+            <h3 className="text-2xl font-display text-vernil-900 mb-4">🔔 În loc de concluzie:</h3>
+            <div className="space-y-3 text-lg text-vernil-800">
+              <p>Psihiatria nu e bau-baul care te leagă de pat și îți dă „calmante".</p>
+              <p>E o ramură a medicinei care, în secolul XXI, salvează vieți, relații și cariere.</p>
+              <p>Dacă îți tratezi corpul, tratează-ți și mintea cu aceeași grijă.</p>
+              <p className="italic pt-4">
+                „Sănătatea mintală nu e un moft, e un act de igienă interioară."
+              </p>
+            </div>
+          </div>
+
+          <div className="text-center text-vernil-800 mt-8">
+            <p className="mb-1">Cu grijă și dedicare,</p>
+            <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+            <p className="flex items-center justify-center">
+              Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru sănătatea dumneavoastră.
+            </p>
+          </div>
+        </>
+      )
+    }
+  ];
+
+  const article = articles.find(a => a.slug === slug);
+
+  if (!article) {
+    return <Navigate to="/blog" replace />;
+  }
+
+  return (
+    <div className="bg-cream">
+      {/* Hero Section */}
+      <section className="relative h-[400px] bg-cover bg-center"
+        style={{
+          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                           url('https://i.imgur.com/TS9pMjM.jpeg')`
+        }}
+      >
+        <div className="absolute inset-0 flex items-center justify-center">
+          <div className="text-center text-cream px-4">
+            <h1 className="text-4xl md:text-5xl font-display mb-4">{article.title}</h1>
+            <p className="text-xl max-w-2xl mx-auto">
+              {article.author} • {article.date}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Article Content */}
+      <section className="py-16 px-4">
+        <div className="max-w-4xl mx-auto">
+          {/* Back to Blog Button */}
+          <div className="mb-8">
+            <Link 
+              to="/blog" 
+              className="inline-flex items-center text-vernil-700 hover:text-vernil-900 transition-colors"
+            >
+              <ArrowLeft className="h-5 w-5 mr-2" />
+              Înapoi la Blog
+            </Link>
+          </div>
+
+          <article className="vintage-card">
+            <div className="mb-8">
+              <div className="flex items-center justify-between mb-6">
+                <div className="flex items-center space-x-4">
+                  <img
+                    src="https://i.imgur.com/bFP0kI6.jpeg"
+                    alt={article.author}
+                    className="w-12 h-12 rounded-full object-cover"
+                  />
+                  <div>
+                    <h3 className="font-display text-vernil-900">{article.author}</h3>
+                    <p className="text-sm text-vernil-700">{article.date}</p>
+                  </div>
+                </div>
+                <div className="flex items-center text-vernil-700">
+                  <Calendar className="h-5 w-5 mr-2" />
+                  <span className="text-sm">Timp de citire: {article.readTime} min</span>
+                </div>
+              </div>
+
+              <div className="prose prose-vernil max-w-none">
+                {article.content}
+              </div>
+            </div>
+
+            <div className="mt-8 pt-8 border-t border-vernil-200">
+              <div className="flex justify-between items-center">
+                <a 
+                  href={getWhatsAppLink()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="vintage-button"
+                >
+                  Programează o Consultație
+                </a>
+                <Link to="/contact" className="hidden md:block text-vernil-700 hover:text-vernil-900 transition-colors">
+                  Contactează-ne
+                </Link>
+              </div>
+            </div>
+          </article>
+
+          {/* Share Section */}
+          <div className="mt-8 text-center">
+            <h3 className="text-xl font-display text-vernil-900 mb-4">Distribuie acest articol</h3>
+            <div className="flex justify-center space-x-4">
+              <button
+                onClick={() => {
+                  const shareUrl = `${window.location.origin}/blog/${article.slug}`;
+                  if (navigator.share) {
+                    navigator.share({
+                      title: article.title,
+                      text: `${article.title} - ${article.author}`,
+                      url: shareUrl,
+                    });
+                  } else {
+                    navigator.clipboard.writeText(shareUrl);
+                    alert('Link-ul a fost copiat în clipboard!');
+                  }
+                }}
+                className="vintage-button"
+              >
+                Distribuie
+              </button>
+              <button
+                onClick={() => {
+                  const shareUrl = `${window.location.origin}/blog/${article.slug}`;
+                  navigator.clipboard.writeText(shareUrl);
+                  alert('Link-ul a fost copiat în clipboard!');
+                }}
+                className="vintage-button"
+              >
+                Copiază Link
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default BlogArticle;

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <!-- Heart with Hand -->
+  <g transform="translate(200, 100)">
+    <!-- Red Heart -->
+    <path d="M300 200 
+             C 200 100, 0 100, 0 300
+             C 0 400, 100 500, 300 650
+             C 500 500, 600 400, 600 300
+             C 600 100, 400 100, 300 200" 
+          fill="#DC2626"/>
+    
+    <!-- Green Hand -->
+    <path d="M150 400
+             C 100 450, 50 500, 50 550
+             C 50 650, 150 700, 300 550
+             C 450 700, 550 650, 550 550
+             C 550 500, 500 450, 450 400"
+          fill="#166534"/>
+    
+    <!-- ECG Line -->
+    <path d="M150 300 L 200 300 L 250 200 L 300 400 L 350 200 L 400 300 L 450 300"
+          stroke="#166534" 
+          stroke-width="15"
+          fill="none"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="850" 
+        font-family="Arial, sans-serif" 
+        font-size="120" 
+        font-weight="bold" 
+        letter-spacing="-2">
+    <tspan fill="#DC2626">CordAorta</tspan>
+    <tspan fill="#166534">Med</tspan>
+  </text>
+</svg>
