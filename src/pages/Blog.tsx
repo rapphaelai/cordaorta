@@ -6,6 +6,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 19,
+      slug: "palpitatiile-inimii-cauze-simptome-cand-mergi-la-cardiolog",
+      title: "Palpitațiile inimii – cauze, simptome și când trebuie să mergi la cardiolog",
+      author: "Dr. Cismaș Andreea",
+      date: "15 Martie 2026",
+      readTime: "8",
+      excerpt: "Palpitațiile reprezintă senzația conștientă a bătăilor inimii, percepută ca bătăi rapide, puternice, neregulate sau \u201Efluturări\u201D în piept. Majoritatea oamenilor le experimentează la un moment dat. De multe ori sunt benigne, însă uneori pot indica o aritmie cardiacă sau o altă afecțiune cardiovasculară. Descoperă cauzele, simptomele și când trebuie să mergi la cardiolog."
+    },
+    {
       id: 18,
       slug: "test-rapid-hba1c-depistare-diabet-prediabet",
       title: "Test rapid pentru depistarea diabetului și prediabetului – Hemoglobina glicozilată (HbA1c)",

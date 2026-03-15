@@ -18,6 +18,254 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 19,
+      slug: "palpitatiile-inimii-cauze-simptome-cand-mergi-la-cardiolog",
+      title: "Palpitațiile inimii – cauze, simptome și când trebuie să mergi la cardiolog",
+      author: "Dr. Cismaș Andreea",
+      date: "15 Martie 2026",
+      readTime: "8",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce sunt palpitațiile?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Palpitațiile reprezintă senzația conștientă a bătăilor inimii, pe care pacientul o poate percepe ca:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>bătăi rapide ale inimii</li>
+                <li>bătăi puternice</li>
+                <li>bătăi neregulate</li>
+                <li>„fluturări" în piept</li>
+                <li>senzația că inima „sare peste o bătaie"</li>
+              </ul>
+            </div>
+
+            <p className="text-lg text-vernil-800">
+              Majoritatea oamenilor experimentează palpitații la un moment dat în viață. De multe ori acestea sunt benigne, însă uneori pot indica o <strong>aritmie cardiacă</strong> sau o altă <strong>afecțiune cardiovasculară</strong>.
+            </p>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Care sunt cele mai frecvente cauze ale palpitațiilor?
+              </h3>
+
+              <h4 className="text-xl font-display text-vernil-900 mb-3 mt-4">
+                1. Aritmii cardiace
+              </h4>
+              <p className="text-lg text-vernil-800 mb-3">
+                Palpitațiile sunt frecvent cauzate de tulburări de ritm cardiac, cum ar fi:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2 mb-4">
+                <li>extrasistole atriale / supraventriculare</li>
+                <li>extrasistole ventriculare</li>
+                <li>tahicardie supraventriculară</li>
+                <li>fibrilație atrială</li>
+                <li>tahicardie ventriculară sau alte aritmii atriale / supraventriculare / ventriculare</li>
+              </ul>
+              <div className="bg-red-50 p-4 rounded mt-2">
+                <p className="text-lg text-vernil-900 font-semibold">
+                  Unele dintre aceste aritmii sunt benigne, dar altele necesită tratament și monitorizare cardiologică!
+                </p>
+              </div>
+
+              <h4 className="text-xl font-display text-vernil-900 mb-3 mt-6">
+                2. Factori legați de stilul de viață
+              </h4>
+              <p className="text-lg text-vernil-800 mb-3">
+                Palpitațiile pot apărea și în absența unei boli cardiace, fiind declanșate de:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2 mb-4">
+                <li>consum excesiv de cafea sau energizante</li>
+                <li>alcool</li>
+                <li>fumat</li>
+                <li>stres și anxietate</li>
+                <li>lipsa somnului</li>
+                <li>deshidratare</li>
+              </ul>
+
+              <h4 className="text-xl font-display text-vernil-900 mb-3 mt-6">
+                3. Alte afecțiuni medicale
+              </h4>
+              <p className="text-lg text-vernil-800 mb-3">
+                Uneori palpitațiile pot fi semnul unei alte probleme medicale, cum ar fi:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>hipertiroidism</li>
+                <li>anemie</li>
+                <li>febră</li>
+                <li>hipoglicemie</li>
+                <li>dezechilibre electrolitice / deshidratare</li>
+              </ul>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-amber-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce simptome pot însoți palpitațiile?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                În unele situații, palpitațiile pot fi însoțite de:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2 mb-4">
+                <li>amețeli</li>
+                <li>senzație de leșin</li>
+                <li>dificultăți de respirație</li>
+                <li>durere toracică</li>
+                <li>transpirații reci</li>
+              </ul>
+              <div className="bg-amber-50 p-4 rounded">
+                <p className="text-lg text-vernil-900 font-semibold">
+                  Dacă apar aceste simptome, este importantă evaluarea cardiologică rapidă.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-6">
+                Cum se investighează palpitațiile?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-6">
+                La clinica <strong>CordAorta Med</strong>, evaluarea palpitațiilor include mai multe etape:
+              </p>
+
+              <div className="space-y-6">
+                <div className="bg-white p-5 rounded-lg">
+                  <h4 className="text-xl font-display text-vernil-900 mb-3">Consultația cardiologică</h4>
+                  <p className="text-lg text-vernil-800 mb-2">Medicul analizează:</p>
+                  <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-1">
+                    <li>frecvența episoadelor</li>
+                    <li>durata lor</li>
+                    <li>factorii declanșatori</li>
+                    <li>istoricul familial de boli cardiace</li>
+                  </ul>
+                </div>
+
+                <div className="bg-white p-5 rounded-lg">
+                  <h4 className="text-xl font-display text-vernil-900 mb-3">Electrocardiograma (ECG)</h4>
+                  <p className="text-lg text-vernil-800 mb-2">ECG-ul este prima investigație și poate identifica:</p>
+                  <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-1">
+                    <li>aritmii cardiace</li>
+                    <li>tulburări de conducere</li>
+                    <li>semne de ischemie cardiacă</li>
+                  </ul>
+                </div>
+
+                <div className="bg-white p-5 rounded-lg">
+                  <h4 className="text-xl font-display text-vernil-900 mb-3">Monitorizarea Holter ECG</h4>
+                  <p className="text-lg text-vernil-800 mb-2">
+                    Dacă palpitațiile nu apar în timpul consultației, se poate recomanda:
+                  </p>
+                  <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-1">
+                    <li>Holter ECG 24 sau 48 de ore</li>
+                  </ul>
+                  <p className="text-lg text-vernil-800 mt-2">
+                    Această investigație înregistrează permanent ritmul inimii și poate identifica aritmiile episodice.
+                  </p>
+                </div>
+
+                <div className="bg-white p-5 rounded-lg">
+                  <h4 className="text-xl font-display text-vernil-900 mb-3">Ecocardiografia</h4>
+                  <p className="text-lg text-vernil-800 mb-2">
+                    Ecografia cardiacă permite evaluarea structurii și funcției inimii și poate depista:
+                  </p>
+                  <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-1">
+                    <li>boli valvulare</li>
+                    <li>cardiomiopatii</li>
+                    <li>modificări ale funcției cardiace</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum se tratează palpitațiile?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Tratamentul depinde de <strong>cauza identificată</strong>!
+              </p>
+
+              <h4 className="text-xl font-display text-vernil-900 mb-3">Modificări ale stilului de viață</h4>
+              <p className="text-lg text-vernil-800 mb-2">În multe situații sunt suficiente:</p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2 mb-4">
+                <li>reducerea consumului de cafeină / nicotină / alcool, ideal renunțarea la fumat și alcool</li>
+                <li>gestionarea stresului</li>
+                <li>somn adecvat</li>
+                <li>hidratare corectă</li>
+              </ul>
+
+              <h4 className="text-xl font-display text-vernil-900 mb-3 mt-4">Tratament medicamentos</h4>
+              <p className="text-lg text-vernil-800 mb-2">În anumite aritmii pot fi prescrise:</p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2 mb-4">
+                <li>beta-blocante</li>
+                <li>blocante de canale de calciu</li>
+                <li>medicamente antiaritmice</li>
+              </ul>
+
+              <h4 className="text-xl font-display text-vernil-900 mb-3 mt-4">Proceduri cardiologice</h4>
+              <p className="text-lg text-vernil-800 mb-2">În cazurile selectate se pot recomanda:</p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>ablația prin cateter</li>
+                <li>implantarea unui pacemaker</li>
+                <li>implantarea unui defibrilator cardiac</li>
+              </ul>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-2 border-red-400">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Când trebuie să mergi la cardiolog?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Consultația cardiologică este recomandată dacă:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>palpitațiile apar frecvent</li>
+                <li>sunt însoțite de amețeli sau leșin</li>
+                <li>apar la efort</li>
+                <li>există antecedente de boli cardiace</li>
+                <li>există istoric familial de moarte subită cardiacă</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Concluzie
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Palpitațiile sunt un simptom frecvent și adesea benign, însă uneori pot indica o problemă cardiacă importantă. <strong>Evaluarea corectă</strong> permite stabilirea diagnosticului și alegerea tratamentului adecvat.
+              </p>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600 text-center">
+              <p className="text-lg text-vernil-800 mb-2">
+                <strong>Programări – CordAorta Med – Arad</strong>
+              </p>
+              <p className="text-lg text-vernil-800 mb-2">
+                Str. Steagului nr 91A
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                Tel: 0742 040 182 sau 0754 508 172
+              </p>
+              <p className="text-lg text-vernil-900 font-semibold">
+                Consultații cardiologice complete pentru diagnosticarea și tratamentul aritmiilor cardiace.
+              </p>
+            </div>
+
+            <div className="text-center text-vernil-800">
+              <p className="mb-1">Cu grijă și dedicare,</p>
+              <p className="font-display mb-1">Dr. Cismaș Andreea</p>
+              <p className="mb-1">CordAorta Med</p>
+              <p className="flex items-center justify-center">
+                Cu <Heart className="h-5 w-5 mx-1 text-red-500" />, pentru inima ta.
+              </p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 18,
       slug: "test-rapid-hba1c-depistare-diabet-prediabet",
       title: "Test rapid pentru depistarea diabetului și prediabetului – Hemoglobina glicozilată (HbA1c)",
