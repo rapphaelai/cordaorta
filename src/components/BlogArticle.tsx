@@ -22,7 +22,7 @@ const BlogArticle = () => {
       slug: "palpitatiile-inimii-cauze-simptome-cand-mergi-la-cardiolog",
       title: "Palpitațiile inimii – cauze, simptome și când trebuie să mergi la cardiolog",
       author: "Dr. Cismaș Andreea",
-      date: "15 Martie 2026",
+      date: "14 Martie 2026",
       readTime: "8",
       content: (
         <>
