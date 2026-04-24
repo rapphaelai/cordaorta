@@ -18,6 +18,49 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 20,
+      slug: "inima-primul-semn-al-existentei",
+      title: "Inima – primul semn al existenței",
+      author: "Dr. Cismaș Andreea",
+      date: "24 Aprilie 2026",
+      readTime: "4",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="rounded-lg overflow-hidden mb-8">
+              <img
+                src="https://imgur.com/6MZa6cS.jpeg"
+                alt="Inima – primul semn al existenței"
+                className="w-full h-auto object-cover rounded-lg"
+              />
+            </div>
+
+            <p className="text-lg text-vernil-800">
+              Inima începe să bată la doar câteva săptămâni după concepție, într-un moment în care viața este încă nevăzută și fragilă. Este uimitor cum, atât de devreme, apare acest prim semn al existenței – un ritm discret, dar esențial, care marchează începutul unei călătorii extraordinare.
+            </p>
+
+            <p className="text-lg text-vernil-800">
+              Ceea ce fascinează profund este faptul că inima nu are nevoie de o comandă externă pentru a porni. Ea funcționează prin propriul ei sistem electric, format din celule capabile să genereze impulsuri și să coordoneze contracțiile. Este ca și cum ar avea, încă de la început, un „ceas" interior perfect reglat, care îi dă viață.
+            </p>
+
+            <p className="text-lg text-vernil-800">
+              În fazele inițiale, inima nu seamănă cu forma pe care o știm, ci este o structură simplă, în continuă transformare. Și totuși, chiar și în această formă incipientă, începe să pompeze sângele, susținând dezvoltarea întregului organism. Este o dovadă că viața nu așteaptă perfecțiunea pentru a începe, ci crește și se organizează pas cu pas, cu o precizie uimitoare.
+            </p>
+
+            <p className="text-lg text-vernil-800">
+              De-a lungul întregii vieți, inima rămâne fidelă acestui mecanism propriu. Ritmul ei poate fi influențat de emoții, de efort sau de liniște, dar esența funcționării ei vine din interior. Bate neîntrerupt, fără pauză, susținând fiecare clipă a existenței noastre.
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <p className="text-lg text-vernil-800 italic">
+                Privind toate acestea, nu putem să nu fim copleșiți de cât de profundă și atent orchestrată este viața. În tăcere, fără zgomot, într-un spațiu nevăzut, începe să bată o inimă. Și poate tocmai aici se află una dintre cele mai simple și profunde înțelegeri: că există un Creator care pune în noi viață, care aprinde această primă bătaie… și tot El este Cel care, la un moment dat, o oprește.
+              </p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 19,
       slug: "palpitatiile-inimii-cauze-simptome-cand-mergi-la-cardiolog",
       title: "Palpitațiile inimii – cauze, simptome și când trebuie să mergi la cardiolog",

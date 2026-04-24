@@ -6,6 +6,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 20,
+      slug: "inima-primul-semn-al-existentei",
+      title: "Inima – primul semn al existenței",
+      author: "Dr. Cismaș Andreea",
+      date: "24 Aprilie 2026",
+      readTime: "4",
+      excerpt: "Inima începe să bată la doar câteva săptămâni după concepție, într-un moment în care viața este încă nevăzută și fragilă. Este uimitor cum, atât de devreme, apare acest prim semn al existenței – un ritm discret, dar esențial, care marchează începutul unei călătorii extraordinare."
+    },
+    {
       id: 19,
       slug: "palpitatiile-inimii-cauze-simptome-cand-mergi-la-cardiolog",
       title: "Palpitațiile inimii – cauze, simptome și când trebuie să mergi la cardiolog",
