@@ -37,7 +37,7 @@ const Home = () => {
     },
     {
       name: "Dr. Topan Mădălina",
-      role: "Medic specialist Gastroenterologie",
+      role: "Medic Primar Gastroenterologie",
       description: "Specializată în diagnosticul și tratamentul afecțiunilor digestive",
       image: "https://i.imgur.com/vMv9Dit.jpeg"
     },

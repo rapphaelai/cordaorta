@@ -22,7 +22,7 @@ const Services = () => {
     },
     {
       name: "Dr. Topan Mădălina",
-      role: "Medic Specialist Gastroenterologie",
+      role: "Medic Primar Gastroenterologie",
       services: [
         "Consultație de specialitate: diagnostic și tratament în bolile gastroenterologice",
         "Ecografie abdominală",

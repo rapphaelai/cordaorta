@@ -11,13 +11,13 @@ const About = () => {
     },
     {
       name: "Dr. Topan Mădălina",
-      role: "Medic specialist Gastroenterologie",
+      role: "Medic Primar Gastroenterologie",
       description: "Specializată în diagnosticul și tratamentul afecțiunilor digestive",
       image: "https://i.imgur.com/vMv9Dit.jpeg"
     },
     {
       name: "Dr. Paraschiv Ciprian",
-      role: "Medic Specialist Pneumologie",
+      role: "Medic Primar Pneumologie",
       description: "Expert în diagnosticul și tratamentul afecțiunilor respiratorii",
       image: "https://i.imgur.com/GYSfgLz.jpeg"
     },
