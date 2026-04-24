@@ -18,8 +18,8 @@ const Home = () => {
     },
     {
       image: "https://i.imgur.com/bhVt1qb.jpeg",
-      title: "Partener Synevo",
-      subtitle: "Acces rapid la analize medicale de laborator și rezultate de încredere"
+      title: "Analize de Laborator",
+      subtitle: "Acces rapid la analize medicale de laborator cu rezultate de încredere în 24h și interpretare de medicii Clinicii noastre"
     },
     {
       image: "https://i.imgur.com/iFc659i.jpeg",
@@ -285,9 +285,9 @@ const Home = () => {
 
             <div className="vintage-card text-center">
               <Flask className="h-12 w-12 text-vernil-800 mx-auto mb-4" />
-              <h3 className="text-xl font-display mb-2">Partener Synevo</h3>
+              <h3 className="text-xl font-display mb-2">Analize de Laborator</h3>
               <p className="text-vernil-700">
-                Acces rapid la analize medicale de laborator și rezultate de încredere prin parteneriatul nostru cu Synevo
+                Acces rapid la analize medicale de laborator cu rezultate de încredere în 24h și interpretare de medicii Clinicii noastre
               </p>
             </div>
 
