@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Calendar, Heart, ArrowLeft } from 'lucide-react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { getWhatsAppLink } from '../utils/whatsapp';
@@ -11,6 +11,7 @@ interface BlogArticleData {
   readTime: string;
   content: React.ReactNode;
   slug: string;
+  image?: string;
 }
 
 const BlogArticle = () => {
@@ -24,6 +25,7 @@ const BlogArticle = () => {
       author: "Dr. Cismaș Andreea",
       date: "24 Aprilie 2026",
       readTime: "4",
+      image: "https://imgur.com/6MZa6cS.jpeg",
       content: (
         <>
           <div className="space-y-8">
@@ -67,6 +69,7 @@ const BlogArticle = () => {
       author: "Dr. Cismaș Andreea",
       date: "14 Martie 2026",
       readTime: "8",
+      image: "https://i.imgur.com/EB4uW2I.jpeg",
       content: (
         <>
           <div className="space-y-8">
@@ -2520,6 +2523,58 @@ const BlogArticle = () => {
   ];
 
   const article = articles.find(a => a.slug === slug);
+
+  useEffect(() => {
+    if (!article) return;
+
+    const ogImage = article.image || 'https://i.imgur.com/UGHpcPV.jpeg';
+    const ogTitle = `${article.title} | CordAorta Med`;
+    const ogDescription = `${article.title} - ${article.author}`;
+    const ogUrl = `https://cordaortamed.ro/blog/${article.slug}`;
+
+    document.title = ogTitle;
+
+    const metaTags: Record<string, string> = {
+      'og:title': ogTitle,
+      'og:description': ogDescription,
+      'og:image': ogImage,
+      'og:url': ogUrl,
+      'og:type': 'article',
+      'twitter:title': ogTitle,
+      'twitter:description': ogDescription,
+      'twitter:image': ogImage,
+      'twitter:card': 'summary_large_image',
+    };
+
+    Object.entries(metaTags).forEach(([property, content]) => {
+      let meta = document.querySelector(`meta[property="${property}"]`) as HTMLMetaElement;
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute('property', property);
+        document.head.appendChild(meta);
+      }
+      meta.setAttribute('content', content);
+    });
+
+    return () => {
+      document.title = 'CordAorta Med Arad | Clinică Medicală de Cardiologie și Specialități în Arad';
+      const defaults: Record<string, string> = {
+        'og:title': 'CordAorta Med Arad | Clinică Medicală de Cardiologie și Specialități în Arad',
+        'og:description': 'Clinică medicală în Arad cu servicii de cardiologie, gastroenterologie, pneumologie, kinetoterapie și psihologie.',
+        'og:image': 'https://i.imgur.com/UGHpcPV.jpeg',
+        'og:url': 'https://cordaortamed.ro/',
+        'og:type': 'website',
+        'twitter:title': 'CordAorta Med Arad | Clinică Medicală de Cardiologie și Specialități în Arad',
+        'twitter:description': 'Clinică medicală în Arad cu servicii de cardiologie, gastroenterologie, pneumologie, kinetoterapie și psihologie.',
+        'twitter:image': 'https://i.imgur.com/UGHpcPV.jpeg',
+        'twitter:card': 'summary_large_image',
+      };
+      Object.entries(defaults).forEach(([property, content]) => {
+        const meta = document.querySelector(`meta[property="${property}"]`) as HTMLMetaElement;
+        if (meta) meta.setAttribute('content', content);
+      });
+    };
+  }, [article]);
 
   if (!article) {
     return <Navigate to="/blog" replace />;
