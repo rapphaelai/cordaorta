@@ -270,7 +270,7 @@ const Home = () => {
               Bun venit la CordAorta Med
             </h2>
             <p className="text-lg text-vernil-700 max-w-3xl mx-auto">
-              Cu o tradiție în cardiologie, pneumologie, gastroenterologie, kinetoterapie și psihologie oferim servicii medicale de înaltă calitate într-un mediu primitor și profesionist.
+              Cu o tradiție în cardiologie, pneumologie, gastroenterologie, medicină internă, endocrinologie, kinetoterapie și psihologie oferim servicii medicale de înaltă calitate într-un mediu primitor și profesionist.
             </p>
           </div>
 
