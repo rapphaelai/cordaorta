@@ -6,6 +6,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 21,
+      slug: "oboseala-la-efort-insuficienta-cardiaca",
+      title: "Oboseala la efort și insuficiența cardiacă – un simptom care nu trebuie ignorat",
+      author: "Dr. Cismaș Andreea",
+      date: "8 Mai 2026",
+      readTime: "7",
+      excerpt: "Mulți pacienți observă la un moment dat că obosesc mai repede decât înainte, nu mai pot urca scările fără pauză, respiră greu la eforturi mici. De multe ori aceste simptome sunt puse pe seama stresului sau vârstei. Totuși, uneori ele pot reprezenta primele semne ale insuficienței cardiace."
+    },
+    {
       id: 20,
       slug: "inima-primul-semn-al-existentei",
       title: "Inima – primul semn al existenței",

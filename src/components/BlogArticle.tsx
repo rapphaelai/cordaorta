@@ -19,6 +19,182 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 21,
+      slug: "oboseala-la-efort-insuficienta-cardiaca",
+      title: "Oboseala la efort și insuficiența cardiacă – un simptom care nu trebuie ignorat",
+      author: "Dr. Cismaș Andreea",
+      date: "8 Mai 2026",
+      readTime: "7",
+      image: "https://imgur.com/oNM6r7L.jpeg",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="rounded-lg overflow-hidden mb-8">
+              <img
+                src="https://imgur.com/oNM6r7L.jpeg"
+                alt="Oboseala la efort și insuficiența cardiacă"
+                className="w-full h-auto object-cover rounded-lg"
+              />
+            </div>
+
+            <p className="text-lg text-vernil-800">
+              Mulți pacienți observă la un moment dat că:
+            </p>
+            <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+              <li>obosesc mai repede decât înainte;</li>
+              <li>nu mai pot urca scările fără pauză;</li>
+              <li>respiră greu la eforturi mici;</li>
+              <li>simt că „nu mai au energie".</li>
+            </ul>
+
+            <p className="text-lg text-vernil-800">
+              De multe ori aceste simptome sunt puse pe seama stresului, vârstei sau oboselii cotidiene. Totuși, uneori ele pot reprezenta primele semne ale <strong>insuficienței cardiace</strong>.
+            </p>
+
+            <p className="text-lg text-vernil-800">
+              Conform celor mai noi recomandări, insuficiența cardiacă este una dintre cele mai frecvente boli cardiovasculare și apare atunci când inima nu mai reușește să pompeze sângele suficient de eficient pentru nevoile organismului.
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce apare oboseala?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                În mod normal, la efort, inima crește cantitatea de sânge și oxigen trimisă către mușchi. În insuficiența cardiacă, acest mecanism nu mai funcționează corespunzător, iar organismul începe să resimtă:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>oboseală rapidă;</li>
+                <li>lipsă de aer;</li>
+                <li>scăderea rezistenței fizice;</li>
+                <li>nevoia de pauze frecvente.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 italic">
+                Pacienții spun adesea: „Înainte puteam face aceste lucruri fără probleme."
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cele mai frecvente simptome
+              </h3>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>oboseala la efort;</li>
+                <li>lipsa de aer;</li>
+                <li>palpitațiile;</li>
+                <li>umflarea picioarelor;</li>
+                <li>creșterea în greutate prin retenție de apă;</li>
+                <li>tuse nocturnă;</li>
+                <li>senzația de sufocare în poziția culcat.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                În unele cazuri, simptomele apar lent și pot fi ignorate luni sau chiar ani.
+              </p>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cine are risc mai mare?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Riscul este mai mare la pacienții cu:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>hipertensiune arterială;</li>
+                <li>diabet;</li>
+                <li>fibrilație atrială;</li>
+                <li>infarct miocardic în antecedente;</li>
+                <li>obezitate;</li>
+                <li>boală renală;</li>
+                <li>fumat;</li>
+                <li>sindrom metabolic;</li>
+                <li>sedentarism.</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce investigații sunt necesare?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Evaluarea cardiologică poate include:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>consult cardiologic;</li>
+                <li>electrocardiogramă (ECG);</li>
+                <li>ecografie cardiacă;</li>
+                <li>analize specifice precum NT-proBNP;</li>
+                <li>test de efort;</li>
+                <li>Holter ECG și monitorizarea tensiunii;</li>
+                <li>angio CT de artere coronare / angiocoronarografie – acolo unde este cazul;</li>
+                <li>RMN cardiac în cazuri selecționate.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Ecografia cardiacă rămâne una dintre cele mai importante investigații pentru evaluarea funcției inimii.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Deficitul de fier și oboseala
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Noile ghiduri europene subliniază importanța deficitului de fier la pacienții cu insuficiență cardiacă. Acesta poate accentua:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>oboseala;</li>
+                <li>lipsa de energie;</li>
+                <li>scăderea capacității de efort.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                De aceea, evaluarea corectă a pacientului trebuie să fie completă și individualizată!
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Stilul de viață contează
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Controlul tensiunii arteriale, renunțarea la fumat, alimentația echilibrată, activitatea fizică adaptată și controlul greutății au un rol esențial în prevenția și evoluția insuficienței cardiace.
+              </p>
+              <p className="text-lg text-vernil-800 mb-3">
+                Oboseala la efort nu trebuie ignorată, mai ales atunci când:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>apare progresiv;</li>
+                <li>limitează activitățile zilnice;</li>
+                <li>se asociază cu lipsă de aer sau palpitații.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Diagnosticată la timp, insuficiența cardiacă poate fi controlată mult mai eficient, iar calitatea vieții pacientului poate fi semnificativ îmbunătățită.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <p className="text-lg text-vernil-800 mb-4">
+                La <strong>CordAorta Med</strong> – diagnosticăm și tratăm insuficiența cardiacă conform celor mai noi recomandări și ghiduri europene. Abordarea pacientului include evaluare cardiologică completă, tratamente moderne personalizate, monitorizare atentă și sprijin pentru recuperarea cardiovasculară.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Totodată, pacienții pot beneficia și de recuperare cardiacă prin gimnastică medicală și programe de kinetoterapie decontate prin CAS, acolo unde există indicație medicală.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <p className="text-sm text-vernil-700 italic">
+                Acest articol este destinat informării pacienților și are rol educativ. Nu reprezintă un material academic și nu poate înlocui consultația medicală. Diagnosticul și recomandările terapeutice trebuie stabilite individual, în urma unui consult cardiologic și a investigațiilor necesare.
+              </p>
+            </div>
+
+            <div className="text-center mt-8">
+              <p className="text-lg font-display text-vernil-900">Dr. Cismaș Andreea</p>
+              <p className="text-vernil-700">Medic cardiolog</p>
+              <p className="text-vernil-700">Prevenție, diagnostic și recuperare cardiovasculară</p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 20,
       slug: "inima-primul-semn-al-existentei",
       title: "Inima – primul semn al existenței",
