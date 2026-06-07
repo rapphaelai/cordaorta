@@ -19,6 +19,117 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 22,
+      slug: "obezitatea-si-hormonii-consult-endocrinologic",
+      title: "Obezitatea și hormonii – când este necesar un consult endocrinologic?",
+      author: "Dr. Toda Laura",
+      date: "7 Iunie 2026",
+      readTime: "5",
+      image: "https://imgur.com/GWJBHoi.jpeg",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="rounded-lg overflow-hidden mb-8">
+              <img
+                src="https://imgur.com/GWJBHoi.jpeg"
+                alt="Obezitatea și hormonii – consult endocrinologic"
+                className="w-full h-auto object-cover rounded-lg"
+              />
+            </div>
+
+            <p className="text-lg text-vernil-800">
+              Conform ghidurilor medicale actuale, obezitatea este o boală cronică și complexă, influențată de numeroși factori: alimentație, activitate fizică, predispoziție genetică, mediu, metabolism și hormoni.
+            </p>
+
+            <p className="text-lg text-vernil-800">
+              Deși majoritatea persoanelor cu obezitate nu au o afecțiune endocrină ca și cauză principală, există situații în care anumite dezechilibre hormonale pot favoriza creșterea în greutate sau pot îngreuna procesul de slăbire.
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cele mai frecvente cauze endocrinologice
+              </h3>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>hipotiroidismul;</li>
+                <li>rezistența la insulină;</li>
+                <li>sindromul ovarelor polichistice;</li>
+                <li>modificările hormonale asociate menopauzei;</li>
+                <li>mai rar, sindromul Cushing și alte afecțiuni endocrine.</li>
+              </ul>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Când este util un consult endocrinologic?
+              </h3>
+              <p className="text-lg text-vernil-800">
+                Un consult endocrinologic poate fi util atunci când excesul ponderal este asociat cu:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2 mt-3">
+                <li>oboseală persistentă;</li>
+                <li>tulburări menstruale;</li>
+                <li>infertilitate;</li>
+                <li>poftă crescută de dulce;</li>
+                <li>acumularea grăsimii abdominale;</li>
+                <li>dificultăți importante în pierderea în greutate.</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <p className="text-lg text-vernil-800">
+                La <strong>CordAorta Med</strong>, <strong>Dr. Toda Laura</strong>, medic specialist endocrinolog, vă stă la dispoziție pentru evaluarea completă a statusului hormonal și stabilirea unui plan terapeutic personalizat.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Abordarea modernă a obezității
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                În acord cu recomandările actuale, managementul obezității presupune o abordare complexă, care poate include:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>optimizarea stilului de viață;</li>
+                <li>consiliere nutrițională;</li>
+                <li>activitate fizică adaptată;</li>
+                <li>pentru pacienții eligibili, terapii medicamentoase moderne destinate tratamentului obezității.</li>
+              </ul>
+            </div>
+
+            <p className="text-lg text-vernil-800 font-semibold">
+              Scopul nu este doar scăderea în greutate, ci îmbunătățirea stării generale de sănătate, reducerea riscului cardiovascular și prevenirea complicațiilor pe termen lung.
+            </p>
+
+            <div className="bg-vernil-50 p-4 rounded-lg border-l-4 border-vernil-800">
+              <p className="text-lg text-vernil-800">
+                Puteți descărca materialul complet în format PDF: {' '}
+                <a
+                  href="/Obezitatea_%C8%99i_hormonii.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-vernil-900 underline font-semibold hover:text-vernil-700 transition-colors"
+                >
+                  Descarcă PDF
+                </a>
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <p className="text-sm text-vernil-700 italic">
+                Acest material este destinat exclusiv informării pacienților. Nu reprezintă un consult medical, un diagnostic sau o recomandare terapeutică individualizată.
+              </p>
+            </div>
+
+            <div className="text-center mt-8">
+              <p className="text-lg font-display text-vernil-900">Dr. Toda Laura</p>
+              <p className="text-vernil-700">Medic Specialist Endocrinolog</p>
+              <p className="text-vernil-700">CordAorta Med</p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 21,
       slug: "oboseala-la-efort-insuficienta-cardiaca",
       title: "Oboseala la efort și insuficiența cardiacă – un simptom care nu trebuie ignorat",
@@ -2794,7 +2905,7 @@ const BlogArticle = () => {
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center space-x-4">
                   <img
-                    src="https://i.imgur.com/bFP0kI6.jpeg"
+                    src={article.author === "Dr. Toda Laura" ? "https://imgur.com/abqInMj.jpeg" : "https://i.imgur.com/bFP0kI6.jpeg"}
                     alt={article.author}
                     className="w-12 h-12 rounded-full object-cover"
                   />

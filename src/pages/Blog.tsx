@@ -6,6 +6,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 22,
+      slug: "obezitatea-si-hormonii-consult-endocrinologic",
+      title: "Obezitatea și hormonii – când este necesar un consult endocrinologic?",
+      author: "Dr. Toda Laura",
+      date: "7 Iunie 2026",
+      readTime: "5",
+      excerpt: "Obezitatea este o boală cronică și complexă, influențată de numeroși factori. Deși majoritatea persoanelor cu obezitate nu au o afecțiune endocrină ca și cauză principală, există situații în care anumite dezechilibre hormonale pot favoriza creșterea în greutate sau pot îngreuna procesul de slăbire."
+    },
+    {
       id: 21,
       slug: "oboseala-la-efort-insuficienta-cardiaca",
       title: "Oboseala la efort și insuficiența cardiacă – un simptom care nu trebuie ignorat",
