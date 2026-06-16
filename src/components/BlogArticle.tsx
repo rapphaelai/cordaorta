@@ -25,13 +25,13 @@ const BlogArticle = () => {
       author: "Dr. Cismaș Andreea",
       date: "16 Iunie 2026",
       readTime: "8",
-      image: "https://i.imgur.com/aS0wAZU.jpeg",
+      image: "https://i.imgur.com/h5kwglG.jpeg",
       content: (
         <>
           <div className="space-y-8">
             <div className="rounded-lg overflow-hidden mb-8">
               <img
-                src="https://i.imgur.com/aS0wAZU.jpeg"
+                src="https://i.imgur.com/h5kwglG.jpeg"
                 alt="Consult cardiologic complet"
                 className="w-full h-auto object-cover rounded-lg"
               />
