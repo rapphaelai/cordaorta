@@ -6,6 +6,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 23,
+      slug: "consult-cardiologic-complet-nu-doar-ascultam-inima",
+      title: 'De ce un consult cardiologic adevărat nu înseamnă doar „să ascultăm inima"?',
+      author: "Dr. Cismaș Andreea",
+      date: "16 Iunie 2026",
+      readTime: "8",
+      excerpt: "Inima nu funcționează izolată, ci într-o legătură permanentă cu toate celelalte organe ale corpului. Un consult cardiologic complet nu trebuie să se limiteze doar la ascultarea cordului cu stetoscopul, ci presupune o evaluare atentă a întregului organism."
+    },
+    {
       id: 22,
       slug: "obezitatea-si-hormonii-consult-endocrinologic",
       title: "Obezitatea și hormonii – când este necesar un consult endocrinologic?",

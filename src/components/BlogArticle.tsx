@@ -19,6 +19,174 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 23,
+      slug: "consult-cardiologic-complet-nu-doar-ascultam-inima",
+      title: 'De ce un consult cardiologic adevărat nu înseamnă doar „să ascultăm inima"?',
+      author: "Dr. Cismaș Andreea",
+      date: "16 Iunie 2026",
+      readTime: "8",
+      image: "https://i.imgur.com/aS0wAZU.jpeg",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="rounded-lg overflow-hidden mb-8">
+              <img
+                src="https://i.imgur.com/aS0wAZU.jpeg"
+                alt="Consult cardiologic complet"
+                className="w-full h-auto object-cover rounded-lg"
+              />
+            </div>
+
+            <p className="text-lg text-vernil-800">
+              De multe ori, pacientii vin la cardiolog spunand: „Doamna doctor, verificati-mi inima sa vedeti daca este bine." Insa realitatea medicala este mult mai complexa. Inima nu functioneaza izolat, ci intr-o legatura permanenta cu toate celelalte organe ale corpului. De aceea, un consult cardiologic complet nu trebuie sa se limiteze doar la ascultarea cordului cu stetoscopul, ci presupune o evaluare atenta a intregului organism, folosind aparatura si investigatii moderne.
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-red-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Inima -- „dirijorul" unei orchestre numite organism
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Inima pompeaza sangele catre fiecare celula din corp, dar, la randul ei, depinde de buna functionare a altor organe. O problema aparuta intr-un alt sistem poate avea consecinte directe asupra sanatatii cardiovasculare.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Un pacient poate avea palpitatii cauzate de o tulburare tiroidiana, dificultati de respiratie determinate de o afectiune pulmonara sau hipertensiune arteriala secundara unei boli renale. Daca ne concentram exclusiv asupra inimii, riscam sa tratam doar efectul si sa omitem adevarata cauza.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Rinichii si inima -- o relatie stransa
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Rinichii regleaza tensiunea arteriala si echilibrul apei si electrolitilor din organism. Atunci cand functia renala este afectata, pot aparea:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>hipertensiune arteriala dificil de controlat;</li>
+                <li>retentie de lichide si agravarea insuficientei cardiace;</li>
+                <li>tulburari de ritm prin modificarea nivelului potasiului si al altor electroliti.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Nu intamplator exista termenul de sindrom cardiorenal, care descrie influenta reciproca dintre cele doua organe.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-blue-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Plamanii pot „vorbi" prin inima
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Bolile pulmonare precum BPOC, astmul bronsic sau apneea obstructiva in somn determina scaderea oxigenarii organismului si obliga inima sa depuna un efort suplimentar. In timp, pot aparea:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>hipertensiune pulmonara;</li>
+                <li>dilatarea inimii drepte;</li>
+                <li>aritmii;</li>
+                <li>insuficienta cardiaca.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                De multe ori, ceea ce pacientul percepe drept o problema cardiaca isi are originea la nivel pulmonar.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Hormonii influenteaza sanatatea inimii
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Dezechilibrele endocrine reprezinta unele dintre cele mai frecvente cauze ascunse ale afectiunilor cardiovasculare. Astfel:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>hipertiroidismul poate provoca palpitatii si fibrilatie atriala;</li>
+                <li>hipotiroidismul favorizeaza cresterea colesterolului;</li>
+                <li>diabetul zaharat accelereaza procesul de ateroscleroza;</li>
+                <li>obezitatea si sindromul metabolic cresc semnificativ riscul de infarct si accident vascular cerebral;</li>
+                <li>excesul de cortizol sau alte tulburari hormonale pot determina hipertensiune arteriala.</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ficatul si metabolismul grasimilor
+              </h3>
+              <p className="text-lg text-vernil-800">
+                Ficatul gras si tulburarile metabolismului lipidic au un impact major asupra riscului cardiovascular. Valorile crescute ale colesterolului si trigliceridelor nu reprezinta doar cifre pe o analiza, ci contribuie la formarea placilor de aterom in artere si la aparitia infarctului miocardic sau a accidentului vascular cerebral.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Sangele si vasele -- transportatorii vietii
+              </h3>
+              <p className="text-lg text-vernil-800">
+                Anemia poate determina oboseala, tahicardie si senzatie de lipsa de aer. Tulburarile de coagulare pot favoriza trombozele sau sangererile, iar boala arteriala periferica reprezinta adesea un semnal de alarma ca ateroscleroza afecteaza intregul organism si nu doar arterele inimii.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce sunt importante aparatele si investigatiile?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Un consult cardiologic modern inseamna mult mai mult decat un stetoscop. In functie de simptomele pacientului si de factorii de risc, evaluarea poate include:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>electrocardiograma (EKG);</li>
+                <li>ecocardiografie;</li>
+                <li>monitorizare Holter EKG;</li>
+                <li>Holter de tensiune arteriala;</li>
+                <li>indice glezna-brat pentru evaluarea circulatiei periferice;</li>
+                <li>analize de sange;</li>
+                <li>evaluarea functiei renale si hepatice;</li>
+                <li>investigatii endocrine sau pulmonare atunci cand situatia o impune.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Aceste investigatii ne permit sa intelegem cauza reala a simptomelor si sa stabilim un plan terapeutic personalizat.
+              </p>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Tratam omul, nu doar inima
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Medicina moderna se indeparteaza tot mai mult de abordarea fragmentata. Un pacient nu este „o inima", „un rinichi" sau „un plaman". Este un intreg in care fiecare organ influenteaza functionarea celorlalte.
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold">
+                Un consult cardiologic complet inseamna sa privim dincolo de electrocardiograma si dincolo de stetoscop. Inseamna sa cautam cauza, sa prevenim complicatiile si sa intelegem ca sanatatea inimii incepe cu sanatatea intregului organism.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <p className="text-lg text-vernil-800 mb-4 font-semibold">
+                Nu asteptati pana cand inima cere ajutor!
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                Aveti grija de inima dumneavoastra inainte ca ea sa va atraga atentia prin boala. Nu asteptati aparitia durerii in piept, a palpitatiilor severe sau a unui eveniment cardiovascular major pentru a solicita un consult.
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                Multe afectiuni cardiovasculare pot fi prevenite, depistate precoce si tratate eficient atunci cand pacientul beneficiaza de o evaluare completa si personalizata.
+              </p>
+              <p className="text-lg text-vernil-800">
+                La <strong>CordAorta Med</strong>, credem ca medicina de calitate inseamna sa privim pacientul in ansamblu. Evaluam nu doar inima, ci si legatura ei cu rinichii, plamanii, sistemul endocrin, metabolismul si vasele de sange, pentru a identifica adevarata cauza a simptomelor si pentru a oferi cele mai bune solutii terapeutice.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <p className="text-sm text-vernil-700 italic">
+                Acest articol are scop informativ si nu inlocuieste consultul medical de specialitate. Fiecare pacient este diferit, cu simptome, antecedente si nevoi specifice, motiv pentru care recomandarile medicale trebuie individualizate in urma unei evaluari complete.
+              </p>
+            </div>
+
+            <div className="text-center mt-8">
+              <p className="text-lg font-display text-vernil-900">Dr. Cismas Andreea</p>
+              <p className="text-vernil-700">Medic cardiolog</p>
+              <p className="text-vernil-700">Preventie, diagnostic si recuperare cardiovasculara</p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 22,
       slug: "obezitatea-si-hormonii-consult-endocrinologic",
       title: "Obezitatea și hormonii – când este necesar un consult endocrinologic?",
