@@ -224,7 +224,7 @@ const Blog = () => {
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center space-x-4">
                     <img
-                      src={article.author === "Dr. Toda Laura" ? "https://imgur.com/abqInMj.jpeg" : article.author === "Dr. Avram Adela" ? "https://i.imgur.com/bFP0kI6.jpeg" : "https://i.imgur.com/bFP0kI6.jpeg"}
+                      src={article.author === "Dr. Toda Laura" ? "https://imgur.com/abqInMj.jpeg" : article.author === "Dr. Avram Adela" ? "https://imgur.com/wFMvUER.jpeg" : "https://i.imgur.com/bFP0kI6.jpeg"}
                       alt={article.author}
                       className="w-12 h-12 rounded-full object-cover"
                     />
