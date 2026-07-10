@@ -6,6 +6,24 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 25,
+      slug: "sauna-imersie-apa-rece-riscuri-inima",
+      title: "Sauna urmată de imersia în apă rece – între beneficiile promovate și riscurile reale pentru inimă",
+      author: "Dr. Cismaș Andreea",
+      date: "10 Iulie 2026",
+      readTime: "10",
+      excerpt: "Alternanța dintre sauna fierbinte și imersia în apă foarte rece a devenit tot mai populară. Deși există unele dovezi privind anumite beneficii metabolice, din punct de vedere cardiologic această practică nu este lipsită de riscuri și poate declanșa evenimente severe, inclusiv aritmii maligne sau moarte cardiacă subită."
+    },
+    {
+      id: 24,
+      slug: "scleroterapia-tratament-minim-invaziv-vene",
+      title: "Scleroterapia – tratamentul minim invaziv al venelor superficiale și al venectaziilor",
+      author: "Dr. Avram Adela",
+      date: "1 Iulie 2026",
+      readTime: "6",
+      excerpt: "Vasele fine roșiatice sau albăstrui, dar și unele vene reticulare vizibile, reprezintă una dintre cele mai frecvente probleme estetice și vasculare. La CordAorta Med, scleroterapia este efectuată după o evaluare completă a circulației venoase, pentru rezultate sigure și de durată."
+    },
+    {
       id: 23,
       slug: "consult-cardiologic-complet-nu-doar-ascultam-inima",
       title: 'De ce un consult cardiologic adevărat nu înseamnă doar „să ascultăm inima"?',
@@ -206,7 +224,7 @@ const Blog = () => {
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center space-x-4">
                     <img
-                      src={article.author === "Dr. Toda Laura" ? "https://imgur.com/abqInMj.jpeg" : "https://i.imgur.com/bFP0kI6.jpeg"}
+                      src={article.author === "Dr. Toda Laura" ? "https://imgur.com/abqInMj.jpeg" : article.author === "Dr. Avram Adela" ? "https://i.imgur.com/bFP0kI6.jpeg" : "https://i.imgur.com/bFP0kI6.jpeg"}
                       alt={article.author}
                       className="w-12 h-12 rounded-full object-cover"
                     />

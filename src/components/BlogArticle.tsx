@@ -19,6 +19,389 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 25,
+      slug: "sauna-imersie-apa-rece-riscuri-inima",
+      title: "Sauna urmată de imersia în apă rece – între beneficiile promovate și riscurile reale pentru inimă",
+      author: "Dr. Cismaș Andreea",
+      date: "10 Iulie 2026",
+      readTime: "10",
+      content: (
+        <>
+          <div className="space-y-8">
+            <p className="text-lg text-vernil-800">
+              In ultimele zile, tragicul deces al fostului fotbalist Gabriel Muresan a readus in atentia publicului un subiect insuficient discutat din perspectiva medicala: impactul expunerii bruste la temperaturi extreme asupra sistemului cardiovascular.
+            </p>
+            <p className="text-lg text-vernil-800">
+              Alternanta dintre sauna fierbinte si imersia in apa foarte rece a devenit tot mai populara, fiind prezentata frecvent in mediul online drept o metoda de recuperare musculara, intarire a sistemului imunitar si crestere a rezilientei organismului.
+            </p>
+            <p className="text-lg text-vernil-800">
+              Desi exista unele dovezi privind anumite beneficii metabolice si asupra recuperarii dupa efort, din punct de vedere cardiologic aceasta practica nu este lipsita de riscuri. Pentru unele persoane, ea poate reprezenta un stres cardiovascular important si, in situatii particulare, poate declansa evenimente severe, inclusiv aritmii maligne sau moarte cardiaca subita.
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-red-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum reactioneaza organismul in timpul saunei?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Expunerea la temperaturi ridicate produce modificari fiziologice complexe, asemanatoare celor intalnite in timpul unui efort fizic moderat:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>vasodilatatie periferica importanta;</li>
+                <li>cresterea frecventei cardiace cu aproximativ 50-70%;</li>
+                <li>cresterea debitului cardiac cu pana la 60-70%;</li>
+                <li>transpiratie abundenta, cu pierdere de apa si electroliti;</li>
+                <li>reducerea volumului circulant si tendinta la deshidratare.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                Aceste adaptari sunt, in general, bine tolerate de persoanele sanatoase, insa solicita suplimentar sistemul cardiovascular.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-blue-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce se intampla cand intram imediat in apa foarte rece?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Problema apare atunci cand organismul incalzit este expus brusc la apa rece. Contactul cu apa rece determina o activare intensa a sistemului nervos simpatic, care produce:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>vasoconstrictie periferica severa;</li>
+                <li>cresterea rapida a tensiunii arteriale;</li>
+                <li>majorarea postincarcarii ventriculului stang;</li>
+                <li>eliberarea masiva de adrenalina si noradrenalina.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                In paralel, daca fata este scufundata sau vine in contact cu apa rece, este activat reflexul de scufundare ("diving reflex"), mediat de nervul vag, care determina bradicardie si modificari ale conducerii electrice cardiace.
+              </p>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                „Autonomic conflict" -- mecanismul care poate declansa aritmii fatale
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Literatura de specialitate descrie un fenomen denumit autonomic conflict. In aceasta situatie, inima primeste simultan doua comenzi contradictorii:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>sistemul nervos simpatic stimuleaza accelerarea activitatii cardiace;</li>
+                <li>sistemul nervos parasimpatic incearca sa o incetineasca.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Aceasta activare simultana destabilizeaza activitatea electrica a miocardului si reprezinta unul dintre cele mai bine documentate mecanisme implicate in aparitia tahicardiei ventriculare, fibrilatiei ventriculare si a mortii cardiace subite in timpul imersiei in apa rece.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce poate aparea infarctul miocardic?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Trecerea brusca la apa rece creste considerabil tensiunea arteriala si consumul de oxigen al inimii. La persoanele care prezinta placi de aterom la nivelul arterelor coronare, chiar daca acestea nu au fost diagnosticate anterior, necesarul crescut de oxigen poate depasi aportul disponibil. Consecintele pot include:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>ischemie miocardica acuta;</li>
+                <li>infarct miocardic;</li>
+                <li>aritmii ventriculare severe;</li>
+                <li>stop cardiac.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                In plus, deshidratarea si pierderea electrolitilor produse prin transpiratie reduc pragul de aparitie al aritmiilor, iar hiperventilatia reflexa determinata de contactul cu apa rece poate amplifica instabilitatea electrica a miocardului.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cine prezinta cel mai mare risc?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Riscul este mai mare la persoanele care au:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>boala coronariana;</li>
+                <li>hipertensiune arteriala;</li>
+                <li>insuficienta cardiaca;</li>
+                <li>cardiomiopatii hipertrofice sau dilatative;</li>
+                <li>sindrom QT lung;</li>
+                <li>sindrom Brugada;</li>
+                <li>tahicardie ventriculara catecolaminergica polimorfa;</li>
+                <li>antecedente de sincopa sau aritmii;</li>
+                <li>consum de alcool;</li>
+                <li>deshidratare;</li>
+                <li>efort fizic intens inainte de sauna.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Este important de retinut ca numeroase persoane care sufera moarte cardiaca subita nu stiau ca au o afectiune cardiovasculara. Uneori, primul simptom al unei boli cardiace este chiar evenimentul fatal.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Exista beneficii demonstrate?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Sauna utilizata in mod corect a fost asociata in mai multe studii observationale, in special cele provenite din Finlanda, cu un risc mai redus de evenimente cardiovasculare si mortalitate, atunci cand este practicata regulat si fara contraste termice extreme.
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                In ceea ce priveste baile reci, dovezile existente sugereaza posibile beneficii asupra recuperarii musculare si a perceptiei durerii dupa efort, insa rezultatele privind efectele cardiovasculare pe termen lung sunt limitate si insuficiente pentru a sustine recomandarea acestei practici in populatia generala.
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold">
+                Pana in prezent, ghidurile europene si americane de cardiologie nu recomanda alternanta brusca dintre sauna fierbinte si imersia in apa foarte rece ca metoda de preventie cardiovasculara.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-green-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Recomandarile cardiologului
+              </h3>
+              <ul className="space-y-3 text-lg text-vernil-800">
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> Evitati intrarea imediata in apa foarte rece dupa sauna.</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> Permiteti organismului sa se raceasca progresiv timp de cateva minute.</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> Hidratati-va corespunzator inainte si dupa sauna.</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> Evitati consumul de alcool inainte de expunerea la temperaturi extreme.</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> Persoanele cu boli cardiovasculare sau factori de risc ar trebui sa solicite sfatul medicului cardiolog inainte de a practica terapii bazate pe contraste termice.</li>
+              </ul>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cand trebuie solicitat ajutor medical?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Solicitati imediat asistenta medicala daca dupa expunerea la temperaturi extreme apar:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>durere toracica;</li>
+                <li>dificultati de respiratie;</li>
+                <li>palpitatii persistente;</li>
+                <li>ameteala severa;</li>
+                <li>pierderea starii de constiinta.</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Concluzii
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Expunerea la temperaturi extreme reprezinta un test important pentru sistemul cardiovascular. In timp ce sauna, utilizata responsabil, poate face parte dintr-un stil de viata sanatos pentru multe persoane, trecerea brusca intr-o baie foarte rece produce modificari hemodinamice si neurovegetative intense, care pot deveni periculoase la persoanele susceptibile.
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold">
+                In cardiologie, preventia inseamna identificarea riscului inainte ca acesta sa se transforme intr-o tragedie. O evaluare cardiologica periodica, controlul factorilor de risc si respectarea limitelor fiziologice ale organismului pot salva vieti.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <h4 className="text-lg font-display text-vernil-900 mb-3">Bibliografie selectiva</h4>
+              <ol className="list-decimal pl-6 text-sm text-vernil-700 space-y-1">
+                <li>Hannuksela ML, Ellahham S. Benefits and risks of sauna bathing. American Journal of Medicine. 2001;110:118-126.</li>
+                <li>Laukkanen T, et al. Sauna bathing is inversely associated with cardiovascular disease and all-cause mortality. JAMA Internal Medicine. 2015;175(4):542-548.</li>
+                <li>Tipton MJ, et al. The autonomic conflict hypothesis of cold water immersion. Experimental Physiology. 2017.</li>
+                <li>European Society of Cardiology. 2021 Guidelines on cardiovascular disease prevention. European Heart Journal. 2021.</li>
+                <li>American Heart Association. Scientific statements regarding exercise, environmental stress and cardiovascular safety.</li>
+                <li>Tipton MJ. Cold water immersion: sudden death and cardiac arrhythmias. Extreme Physiology & Medicine.</li>
+              </ol>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <p className="text-sm text-vernil-700 italic">
+                Acest articol are scop informativ si nu inlocuieste consultul medical de specialitate. Fiecare pacient este diferit, cu simptome, antecedente si nevoi specifice, motiv pentru care recomandarile medicale trebuie individualizate in urma unei evaluari complete.
+              </p>
+            </div>
+
+            <div className="text-center mt-8">
+              <p className="text-lg font-display text-vernil-900">Dr. Cismas Andreea</p>
+              <p className="text-vernil-700">Medic specialist Cardiologie</p>
+              <p className="text-vernil-700">CordAorta Med</p>
+            </div>
+
+            <div className="text-center">
+              <a
+                href="/Saună.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="vintage-button inline-flex items-center"
+              >
+                Descarca articolul PDF
+              </a>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
+      id: 24,
+      slug: "scleroterapia-tratament-minim-invaziv-vene",
+      title: "Scleroterapia – tratamentul minim invaziv al venelor superficiale și al venectaziilor",
+      author: "Dr. Avram Adela",
+      date: "1 Iulie 2026",
+      readTime: "6",
+      content: (
+        <>
+          <div className="space-y-8">
+            <p className="text-xl text-vernil-800 font-semibold italic">
+              Picioarele tale merita sa fie sanatoase si frumoase.
+            </p>
+            <p className="text-lg text-vernil-800">
+              Vasele fine rosiatice sau albastrui ("vene in panza de paianjen"), dar si unele vene reticulare vizibile, reprezinta una dintre cele mai frecvente probleme estetice si vasculare intalnite la femei, dar si la barbati.
+            </p>
+            <p className="text-lg text-vernil-800">
+              La <strong>Clinica CordAorta Med</strong>, aceste proceduri sunt efectuate de <strong>Dr. Avram Adela -- medic specialist chirurgie vasculara</strong>, dupa o evaluare completa a circulatiei venoase.
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce este scleroterapia?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Scleroterapia este o procedura minim invaziva prin care se injecteaza, cu ajutorul unui ac foarte fin, o substanta sclerozanta in venele afectate. Aceasta produce inchiderea controlata a venei, care in timp este resorbita de organism, iar circulatia este preluata de venele sanatoase.
+              </p>
+              <p className="text-lg text-vernil-800 mb-3">Rezultatul este:</p>
+              <ul className="space-y-2 text-lg text-vernil-800">
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> diminuarea sau disparitia venelor inestetice;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> ameliorarea senzatiei de picioare grele;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> reducerea disconfortului local;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> imbunatatirea aspectului estetic al membrelor inferioare.</li>
+              </ul>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-blue-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cine poate beneficia?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Scleroterapia este indicata pacientilor care prezinta:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>telangiectazii ("vase sparte", vene in panza de paianjen);</li>
+                <li>vene reticulare albastrui;</li>
+                <li>unele varice de dimensiuni mici si medii, atent selectionate;</li>
+                <li>simptome precum senzatia de greutate, arsura sau disconfort asociate insuficientei venoase superficiale.</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce investigatii efectuam inainte?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                La CordAorta Med nu tratam doar aspectul estetic, ci identificam cauza. Inaintea oricarei proceduri sunt recomandate:
+              </p>
+              <ul className="space-y-2 text-lg text-vernil-800">
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10003;</span> consultatie de chirurgie vasculara;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10003;</span> ecografie Doppler venoasa a membrelor inferioare;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10003;</span> evaluarea sistemului venos superficial si profund;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10003;</span> stabilirea indicatiei terapeutice personalizate.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Ecografia Doppler este esentiala deoarece uneori venele vizibile la suprafata reprezinta doar consecinta unei insuficiente venoase mai profunde. In aceste situatii, tratarea exclusiva a venelor superficiale nu ofera rezultatul dorit.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum se desfasoara procedura?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Procedura este realizata in cabinet, fara internare si fara anestezie. Medicul injecteaza cu un ac foarte fin substanta sclerozanta direct in vasele afectate.
+              </p>
+              <p className="text-lg text-vernil-800 mb-3">
+                Procedura dureaza aproximativ <strong>15-30 de minute</strong>, in functie de numarul si dimensiunea venelor tratate. Majoritatea pacientilor descriu doar un usor disconfort sau o senzatie tranzitorie de intepatura.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Dupa tratament, pacientul poate pleca acasa si isi poate relua activitatile obisnuite.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-green-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce recomandari exista dupa procedura?
+              </h3>
+              <ul className="space-y-3 text-lg text-vernil-800">
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> mers pe jos timp de 20-30 minute imediat dupa tratament;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> purtarea ciorapilor compresivi conform indicatiei medicului;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> evitarea bailor fierbinti, saunei si expunerii la temperaturi ridicate in primele zile;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> evitarea expunerii directe la soare si a bronzului asupra zonelor tratate pana la disparitia completa a eventualelor echimoze sau hiperpigmentari;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> prezentarea la controlul recomandat.</li>
+              </ul>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-blue-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Care este cea mai buna perioada pentru scleroterapie?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Desi procedura poate fi efectuata in orice perioada a anului, <strong>toamna, iarna si inceputul primaverii</strong> sunt considerate perioadele ideale, deoarece:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>temperaturile sunt mai scazute si permit purtarea confortabila a ciorapilor compresivi;</li>
+                <li>expunerea la soare este redusa, diminuand riscul aparitiei hiperpigmentarii;</li>
+                <li>pana la sezonul cald exista suficient timp pentru obtinerea rezultatului estetic optim, deoarece disparitia venelor tratate este progresiva si poate necesita mai multe sedinte.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                In sezonul cald procedura se poate realiza in continuare, insa este necesara respectarea cu strictete a recomandarilor privind protectia solara si compresia.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cate sedinte sunt necesare?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Numarul sedintelor difera de la un pacient la altul si depinde de:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>extinderea leziunilor;</li>
+                <li>tipul venelor tratate;</li>
+                <li>existenta insuficientei venoase;</li>
+                <li>raspunsul individual la tratament.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                Uneori este suficienta o singura sedinta, iar in alte cazuri sunt necesare mai multe tratamente efectuate la intervale recomandate de medic.
+              </p>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                La CordAorta Med
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                La Clinica CordAorta Med, tratamentul venelor superficiale este precedat intotdeauna de o evaluare vasculara completa. Scopul nostru nu este doar imbunatatirea aspectului estetic, ci si identificarea si tratarea corecta a insuficientei venoase atunci cand aceasta este prezenta.
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold">
+                Dr. Avram Adela va poate recomanda cea mai potrivita solutie terapeutica, adaptata fiecarui caz, pentru rezultate sigure, naturale si de durata.
+              </p>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold italic">
+                Pentru noi, fiecare pas conteaza la fel de mult ca fiecare bataie de inima.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <p className="text-sm text-vernil-700 italic">
+                Acest articol are scop informativ si nu inlocuieste consultul medical de specialitate. Fiecare pacient este diferit, cu simptome, antecedente si nevoi specifice, motiv pentru care recomandarile medicale trebuie individualizate in urma unei evaluari complete.
+              </p>
+            </div>
+
+            <div className="text-center mt-8">
+              <p className="text-lg font-display text-vernil-900">Dr. Avram Adela</p>
+              <p className="text-vernil-700">Medic specialist chirurgie vasculara</p>
+              <p className="text-vernil-700">CordAorta Med</p>
+            </div>
+
+            <div className="text-center">
+              <a
+                href="/Scleroterapie.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="vintage-button inline-flex items-center"
+              >
+                Descarca articolul PDF
+              </a>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 23,
       slug: "consult-cardiologic-complet-nu-doar-ascultam-inima",
       title: 'De ce un consult cardiologic adevărat nu înseamnă doar „să ascultăm inima"?',
