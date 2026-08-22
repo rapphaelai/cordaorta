@@ -6,6 +6,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 26,
+      slug: "de-ce-obosesc-asa-de-repede-poate-fi-inima-de-vina",
+      title: "De ce obosesc atât de repede? Poate fi inima de vină?",
+      author: "Dr. Cismaș Andreea",
+      date: "22 August 2026",
+      readTime: "8",
+      excerpt: "Oboseala este unul dintre cele mai frecvente simptome întâlnite în cabinet. De cele mai multe ori, ea poate avea explicații simple. Uneori însă, scăderea capacității de efort poate fi primul semnal al unei afecțiuni cardiovasculare. Când oboseala nu mai este doar oboseală?"
+    },
+    {
       id: 25,
       slug: "sauna-imersie-apa-rece-riscuri-inima",
       title: "Sauna urmată de imersia în apă rece – între beneficiile promovate și riscurile reale pentru inimă",

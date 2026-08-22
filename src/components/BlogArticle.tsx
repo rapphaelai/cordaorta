@@ -19,6 +19,198 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 26,
+      slug: "de-ce-obosesc-asa-de-repede-poate-fi-inima-de-vina",
+      title: "De ce obosesc atât de repede? Poate fi inima de vină?",
+      author: "Dr. Cismaș Andreea",
+      date: "22 August 2026",
+      readTime: "8",
+      image: "https://imgur.com/gk2mes2.jpeg",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="rounded-lg overflow-hidden mb-8">
+              <img
+                src="https://imgur.com/gk2mes2.jpeg"
+                alt="De ce obosesc atât de repede? Poate fi inima de vină?"
+                className="w-full h-auto object-cover rounded-lg"
+              />
+            </div>
+
+            <p className="text-xl text-vernil-800 font-semibold italic">
+              Partea I - Cand oboseala poate fi un semnal al inimii
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <p className="text-lg text-vernil-800 italic mb-2">{'"'}Nu mai am energia de altadata.{'"'}</p>
+              <p className="text-lg text-vernil-800 italic mb-2">{'"'}Obosesc numai cand urc cateva trepte.{'"'}</p>
+              <p className="text-lg text-vernil-800 italic mb-2">{'"'}Trebuie sa ma opresc din mers ca sa-mi trag sufletul.{'"'}</p>
+              <p className="text-lg text-vernil-800 italic">{'"'}Oare este de la varsta sau poate fi din cauza inimii?{'"'}</p>
+            </div>
+
+            <p className="text-lg text-vernil-800">
+              Oboseala este unul dintre cele mai frecvente simptome intalnite in cabinet. De cele mai multe ori, ea poate avea explicatii simple: o perioada aglomerata, somn insuficient, stres, lipsa miscarii sau o alimentatie dezechilibrata.
+            </p>
+
+            <p className="text-lg text-vernil-800 font-semibold">
+              Uneori insa, scaderea capacitatii de efort poate fi primul semnal al unei afectiuni cardiovasculare.
+            </p>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-blue-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce inseamna, de fapt, {'"'}obosesc repede{'"'}?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Pentru medic, este foarte important sa inteleaga ce numeste pacientul {'"'}oboseala{'"'}. Este vorba despre somnolenta si lipsa generala de energie? Despre slabiciune musculara? Sau despre faptul ca, la mers, la urcatul scarilor ori in timpul activitatilor obisnuite, apar lipsa de aer, palpitatiile si nevoia de a face pauza?
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold">
+                Oboseala care poate sugera o cauza cardiaca se manifesta, de obicei, prin scaderea tolerantei la efort.
+              </p>
+              <p className="text-lg text-vernil-800 mt-4">
+                Cu alte cuvinte, activitati pe care inainte le faceai fara dificultate incep sa devina tot mai solicitante. Nu oboseala aparuta dupa o zi grea este cea care ne atrage cel mai mult atentia, ci schimbarea fata de propriul nivel obisnuit: pana de curand urcai doua etaje fara sa te opresti, iar acum simti nevoia sa faci pauza dupa primul.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-red-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum poate inima sa provoace oboseala?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                In timpul efortului, muschii au nevoie de mai mult oxigen, iar inima trebuie sa pompeze o cantitate mai mare de sange. Daca inima nu reuseste sa raspunda corespunzator acestei solicitari, organismul poate transmite semnale precum:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>oboseala disproportionata fata de efort;</li>
+                <li>lipsa de aer;</li>
+                <li>slabiciune la nivelul picioarelor;</li>
+                <li>palpitatii;</li>
+                <li>ameteala;</li>
+                <li>presiune sau disconfort in piept;</li>
+                <li>nevoia de a te opri din mers.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                Astfel de manifestari pot aparea in insuficienta cardiaca, in anumite tulburari de ritm, in bolile valvelor inimii sau in boala coronariana.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Manifestari mai putin tipice
+              </h3>
+              <p className="text-lg text-vernil-800">
+                La unele persoane, inclusiv la femei, ischemia cardiaca poate fi insotita de manifestari mai putin sugestive la prima vedere: oboseala neobisnuita, lipsa de aer, greata, transpiratii, ameteala sau o stare generala dificil de explicat. Totusi, durerea sau disconfortul toracic raman manifestari importante si nu trebuie ignorate.
+              </p>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Aceasta nu inseamna ca orice episod de oboseala reprezinta o problema cardiaca, ci ca o schimbare noua si evidenta nu trebuie ignorata.
+              </p>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce simptome asociate ne fac sa ne gandim mai mult la inima?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Este indicata o evaluare medicala atunci cand oboseala:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>a aparut recent si nu are o explicatie evidenta;</li>
+                <li>se accentueaza progresiv;</li>
+                <li>apare la eforturi din ce in ce mai mici;</li>
+                <li>este insotita de lipsa de aer;</li>
+                <li>se asociaza cu palpitatii, ameteali sau senzatie de lesin;</li>
+                <li>apare impreuna cu presiune ori durere in piept;</li>
+                <li>este insotita de umflarea picioarelor;</li>
+                <li>se asociaza cu dificultati de respiratie in pozitie culcata;</li>
+                <li>provoaca treziri nocturne din cauza lipsei de aer.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                Evaluarea este cu atat mai importanta daca persoana are hipertensiune arteriala, diabet, colesterol crescut, fumeaza, are antecedente cardiovasculare sau cazuri de boala cardiaca in familie.
+              </p>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Cand este nevoie de ajutor imediat?
+              </h3>
+              <p className="text-lg mb-3">
+                Sunati la 112 daca oboseala sau slabiciunea apar brusc si sunt insotite de:
+              </p>
+              <ul className="list-disc pl-6 text-lg space-y-2">
+                <li>durere, presiune sau senzatie de apasare in piept;</li>
+                <li>lipsa severa de aer;</li>
+                <li>transpiratii reci;</li>
+                <li>greata sau stare de rau intensa;</li>
+                <li>ameteala severa sau pierderea starii de constienta;</li>
+                <li>durere care iradiaza spre unul sau ambele brate, spate, umar, gat ori mandibula.</li>
+              </ul>
+              <p className="text-lg mt-4 font-semibold">
+                Intr-o astfel de situatie, nu asteptati ca simptomele sa dispara si nu va deplasati singur la spital.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Oboseala este un simptom, nu un diagnostic
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Oboseala nu inseamna automat ca inima este bolnava. Anemia, afectiunile tiroidei, diabetul, bolile pulmonare, apneea in somn, anumite medicamente, stresul, depresia, somnul insuficient si lipsa activitatii fizice pot produce simptome asemanatoare.
+              </p>
+              <p className="text-lg text-vernil-800">
+                De aceea, cauza nu poate fi stabilita doar pe baza unei senzatii si nici prin automedicatie. Discutia cu medicul, examenul clinic si, in functie de situatie, electrocardiograma, ecografia cardiaca, analizele de sange, monitorizarea Holter sau alte investigatii pot ajuta la identificarea problemei reale.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <p className="text-lg text-vernil-800 mb-4 font-semibold">
+                Asculta-ti organismul. Daca activitatile obisnuite au devenit dintr-odata mai grele, nu considera automat ca este doar varsta sau lipsa de energie.
+              </p>
+              <p className="text-lg text-vernil-800 italic">
+                Uneori, oboseala este felul discret prin care inima ne spune ca are nevoie de atentie.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <h4 className="text-lg font-display text-vernil-900 mb-3">Referinte medicale</h4>
+              <ol className="list-decimal pl-6 text-sm text-vernil-700 space-y-1">
+                <li>McDonagh TA, Metra M, Adamo M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. European Heart Journal. 2021;42(36):3599-3726.</li>
+                <li>McDonagh TA, Metra M, Adamo M, et al. 2023 Focused Update of the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. European Heart Journal. 2023;44(37):3627-3639.</li>
+                <li>Van Gelder IC, Rienstra M, Bunting KV, et al. 2024 ESC Guidelines for the management of atrial fibrillation. European Heart Journal. 2024;45(36):3314-3414.</li>
+                <li>Vrints C, Andreotti F, Koskinas KC, et al. 2024 ESC Guidelines for the management of chronic coronary syndromes. European Heart Journal. 2024;45(36):3415-3537.</li>
+                <li>Praz F, Borger MA, Lanz J, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease. European Heart Journal. 2025;46(44):4635-4736.</li>
+                <li>Byrne RA, Rossello X, Coughlan JJ, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. European Heart Journal. 2023;44(38):3720-3826.</li>
+                <li>American Heart Association. Heart Failure Signs and Symptoms. Ultima revizuire: 29 mai 2025.</li>
+                <li>American Heart Association. Warning Signs of a Heart Attack. Ultima revizuire: 12 decembrie 2024.</li>
+                <li>NHS. Tiredness and Fatigue - Causes, Evaluation and Warning Signs.</li>
+              </ol>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <p className="text-sm text-vernil-700 italic">
+                Materialul are caracter informativ si nu inlocuieste consultatia si evaluarea medicala individuala.
+              </p>
+            </div>
+
+            <div className="text-center mt-8">
+              <p className="text-lg font-display text-vernil-900">Dr. Andreea Cismas</p>
+              <p className="text-vernil-700">Medic specialist cardiolog</p>
+              <p className="text-vernil-700">CordAorta Med</p>
+              <p className="text-vernil-700 italic mt-2">Pentru noi, fiecare bataie de inima conteaza.</p>
+            </div>
+
+            <div className="text-center">
+              <a
+                href="/De_ce_obosesc_a%C8%99a_de_repede_.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="vintage-button inline-flex items-center"
+              >
+                Descarca articolul PDF
+              </a>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 25,
       slug: "sauna-imersie-apa-rece-riscuri-inima",
       title: "Sauna urmată de imersia în apă rece – între beneficiile promovate și riscurile reale pentru inimă",
