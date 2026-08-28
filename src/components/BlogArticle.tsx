@@ -25,13 +25,13 @@ const BlogArticle = () => {
       author: "Dr. Cismaș Andreea",
       date: "28 August 2026",
       readTime: "10",
-      image: "https://imgur.com/gk2mes2.jpeg",
+      image: "https://imgur.com/wCveoMs.jpeg",
       content: (
         <>
           <div className="space-y-8">
             <div className="rounded-lg overflow-hidden mb-8">
               <img
-                src="https://imgur.com/gk2mes2.jpeg"
+                src="https://imgur.com/wCveoMs.jpeg"
                 alt="Insuficiența cardiacă – tratament conform Ghidului ESC 2026"
                 className="w-full h-auto object-cover rounded-lg"
               />
