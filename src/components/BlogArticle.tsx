@@ -19,6 +19,248 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 27,
+      slug: "insuficienta-cardiaca-tratament-ghid-esc-2026",
+      title: "De ce obosesc atât de repede? Partea a II-a – Când diagnosticul este insuficiența cardiacă",
+      author: "Dr. Cismaș Andreea",
+      date: "28 August 2026",
+      readTime: "10",
+      image: "https://imgur.com/gk2mes2.jpeg",
+      content: (
+        <>
+          <div className="space-y-8">
+            <div className="rounded-lg overflow-hidden mb-8">
+              <img
+                src="https://imgur.com/gk2mes2.jpeg"
+                alt="Insuficiența cardiacă – tratament conform Ghidului ESC 2026"
+                className="w-full h-auto object-cover rounded-lg"
+              />
+            </div>
+
+            <p className="text-xl text-vernil-800 font-semibold italic">
+              Partea a II-a - Cum poate tratamentul corect sa redea pacientului respiratia, puterea si speranta
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <p className="text-lg text-vernil-800 italic">
+                „Acum doua saptamani ma opream dupa cativa pasi. Astazi am ajuns singur pana la cabinet. Parca sunt alt om."
+              </p>
+            </div>
+
+            <p className="text-lg text-vernil-800">
+              In prima parte a acestei serii am vorbit despre oboseala: cand poate fi explicata prin stres, somn insuficient sau lipsa miscarii si cand poate reprezenta un semnal al inimii. Ideea esentiala ramane aceeasi: oboseala este un simptom, nu un diagnostic.
+            </p>
+
+            <p className="text-lg text-vernil-800 font-semibold">
+              Uneori insa, in spatele oboselii la efort, al lipsei de aer si al picioarelor umflate se afla un diagnostic serios, dar tratabil: insuficienta cardiaca.
+            </p>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-blue-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Insuficienta cardiaca nu inseamna ca inima s-a oprit
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Inseamna ca inima nu mai reuseste sa pompeze sau sa primeasca sangele suficient de eficient pentru nevoile organismului. Uneori muschiul cardiac se contracta mai slab. Alteori, contractia pare pastrata, dar inima este rigida si se umple cu dificultate. In ambele situatii, pacientul poate avea simptome importante.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Multi oameni imi spun ca nu mai pot urca scarile, ca trebuie sa se opreasca dupa cativa pasi sau ca nu mai reusesc sa faca lucruri pe care inainte le faceau fara sa se gandeasca. Unii dorm cu mai multe perne pentru ca respira greu intinsi. Altii observa ca li se umfla gleznele, ca se ingrasa rapid prin retentie de apa ori ca obosesc chiar si cand se imbraca.
+              </p>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Semnele care merita evaluate
+              </h3>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>oboseala nou aparuta sau o scadere evidenta a capacitatii de efort;</li>
+                <li>lipsa de aer la mers, la urcat scari, in pozitie culcata sau in timpul noptii;</li>
+                <li>umflarea gleznelor si a gambelor;</li>
+                <li>crestere rapida in greutate, de exemplu peste 2 kg intr-o saptamana;</li>
+                <li>palpitatii, ameteali, tuse nocturna, balonare sau pierderea poftei de mancare.</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Diagnosticul pe care il tratez cu mandrie
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Insuficienta cardiaca este diagnosticul pe care il tratez cu mandrie. Nu pentru ca ar fi o boala usoara, ci pentru ca medicina moderna ne ofera astazi posibilitatea de a schimba profund evolutia si viata pacientului.
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                Atunci cand diagnosticul este pus la timp, tratamentul este inceput corect, conform ghidului, iar pacientul revine la control in cel mult doua saptamani, de multe ori in fata mea se afla parca un alt om. Pacientul care se oprea dupa cativa pasi imi spune ca poate merge din nou. Cel care nu putea dormi intins incepe sa respire mai bine. Edemele se reduc, organismul elimina surplusul de apa, iar energia revine treptat.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Nu inseamna ca boala a disparut si nici ca fiecare pacient va raspunde identic. Inseamna ca un diagnostic corect, un tratament bine ales, monitorizarea atenta si implicarea pacientului pot produce schimbari extraordinare.
+              </p>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+              <p className="text-lg italic">
+                Medicina evolueaza, Slava Domnului! Iar noi, cu ajutorul Lui si folosind cu responsabilitate stiinta, putem salva vieti si putem reda oamenilor speranta.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce aduce nou Ghidul ESC 2026
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Noul Ghid al Societatii Europene de Cardiologie pentru insuficienta cardiaca pune un accent si mai mare pe preventie, diagnostic precoce, initierea rapida a tratamentului si urmarirea apropiata a pacientului.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                1. O clasificare mai simpla
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Vechea categorie de insuficienta cardiaca cu fractie de ejectie usor redusa dispare. Ghidul descrie acum doua mari fenotipuri: insuficienta cardiaca cu fractie de ejectie redusa, atunci cand FEVS este sub 50%, si insuficienta cardiaca cu fractie de ejectie pastrata, cand FEVS este de cel putin 50%.
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold">
+                In plus, insuficienta cardiaca este privita in stadii, de la pacientul aflat doar la risc pana la boala avansata. Mesajul este important: nu trebuie sa asteptam ca pacientul sa ajunga sever simptomatic pentru a interveni.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-blue-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                2. Tratamentul trebuie inceput si optimizat fara intarzieri
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Ghidul recomanda reevaluarea si cresterea treptata a tratamentului, cand este posibil, la intervale de 1-2 saptamani. Acesta este motivul pentru care chem pacientul repede la control: verific simptomele, tensiunea, pulsul, greutatea, edemele, functia renala si potasiul si ajustez tratamentul in siguranta.
+              </p>
+              <p className="text-lg text-vernil-800">
+                In insuficienta cardiaca cu fractie de ejectie redusa, tratamentul fundamental se bazeaza pe asocierea precoce a medicamentelor care modifica evolutia bolii: inhibitor SGLT2, antagonist al receptorilor mineralocorticoizi, betablocant si tratament care actioneaza asupra sistemului renina-angiotensina, preferabil ARNI la pacientii potriviti. Diureticul este esential atunci cand exista congestie, pentru a elimina surplusul de lichid si a ameliora respiratia.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-green-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                3. Doua clase sunt recomandate acum indiferent de fractia de ejectie
+              </h3>
+              <p className="text-lg text-vernil-800">
+                La pacientii cu insuficienta cardiaca simptomatica, ghidul recomanda inhibitorii SGLT2 si antagonistii receptorilor mineralocorticoizi indiferent de valoarea fractiei de ejectie, daca pacientul este eligibil si poate fi monitorizat corespunzator. Extinderea recomandarii pentru antagonistii receptorilor mineralocorticoizi la intregul spectru al fractiei de ejectie este una dintre cele mai importante noutati ale ghidului.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                4. Tratamentul nu se opreste doar pentru ca pacientul se simte bine
+              </h3>
+              <p className="text-lg text-vernil-800">
+                Chiar daca simptomele dispar sau fractia de ejectie se imbunatateste, tratamentul fundamental trebuie, de regula, continuat la dozele maxime tolerate. O inima care si-a revenit sub tratament nu este automat o inima vindecata definitiv. Oprirea nejustificata a medicatiei poate permite bolii sa reapara.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                5. Obezitatea este tratata ca parte a bolii, nu doar ca un numar pe cantar
+              </h3>
+              <p className="text-lg text-vernil-800">
+                Pentru pacientii atent selectati, cu insuficienta cardiaca simptomatica, FEVS de cel putin 45% si IMC de minimum 30 kg/m2, semaglutida sau tirzepatida pot fi luate in considerare indiferent daca exista sau nu diabet. Scopul recomandarii este reducerea greutatii si imbunatatirea capacitatii de efort si a calitatii vietii. Indicatia trebuie stabilita medical, individual, nu doar pe baza dorintei de a slabi.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                6. Recuperarea cardiovasculara devine o parte esentiala a tratamentului
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Exercitiul fizic personalizat, in cadrul unui program multidisciplinar de recuperare cardiovasculara, este recomandat tuturor pacientilor stabili, daca nu exista contraindicatii. Dupa un episod de decompensare, recuperarea trebuie inceputa cat mai curand posibil, atunci cand este sigur.
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold">
+                Medicamentele ajuta inima sa functioneze mai eficient si reduc riscul de spitalizare si deces. Recuperarea ajuta pacientul sa isi recapete forta, increderea si independenta. Cele doua nu se exclud; se completeaza.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                De ce conteaza atat de mult controlul la doua saptamani
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Primele saptamani nu sunt o perioada de asteptare, ci una de tratament activ. La control pot observa daca pacientul elimina corect lichidele, daca mai are semne de congestie, daca tolereaza medicatia si daca dozele pot fi crescute.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Uneori schimbarea este vizibila rapid. Alteori este nevoie de rabdare, ajustari repetate si investigatii suplimentare. Important este ca pacientul sa nu ramana luni intregi pe o schema incompleta sau pe doze prea mici fara reevaluare.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-green-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce poate face pacientul acasa
+              </h3>
+              <ul className="space-y-3 text-lg text-vernil-800">
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> sa isi ia tratamentul exact cum a fost prescris si sa nu il intrerupa cand se simte mai bine;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> sa se cantareasca regulat, preferabil dimineata, in conditii asemanatoare;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> sa urmareasca edemele, respiratia si distanta pe care o poate parcurge;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> sa masoare tensiunea si pulsul conform recomandarii;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> sa respecte recomandarile individuale privind sarea, lichidele, alimentatia si miscarea;</li>
+                <li className="flex items-start"><span className="text-green-600 mr-2 font-bold">&#10004;</span> sa anunte medicul daca simptomele se agraveaza sau apar reactii adverse.</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Cand este o urgenta
+              </h3>
+              <p className="text-lg mb-3">
+                Sunati la 112 daca lipsa de aer este severa sau apare brusc, daca exista durere toracica persistenta, lesin, confuzie, buze vinetii, transpiratii reci ori o agravare rapida a starii generale.
+              </p>
+              <p className="text-lg font-semibold">
+                Aceste situatii nu trebuie amanate pana la urmatorul control.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-800">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Un diagnostic serios, dar nu lipsit de speranta
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Insuficienta cardiaca ramane o boala importanta, care necesita monitorizare pe termen lung. Dar astazi avem mai multe posibilitati ca oricand sa prevenim agravarea, sa reducem spitalizarile, sa prelungim viata si sa redam pacientului capacitatea de a face lucrurile care conteaza pentru el.
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                De aceea am ales sa scriu acest articol. Pentru ca omul care oboseste dupa cativa pasi sa nu creada automat ca este doar varsta, lipsa de conditie fizica sau ceva cu care trebuie sa se obisnuiasca. Uneori, in spatele oboselii se afla o inima care cere ajutor. Iar cand o ascultam la timp si tratam corect cauza, schimbarea poate fi extraordinara.
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold italic">
+                Asculta-ti organismul. Oboseala este un simptom, nu un diagnostic.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <h4 className="text-lg font-display text-vernil-900 mb-3">Sursa medicala principala</h4>
+              <p className="text-sm text-vernil-700">
+                2026 ESC Guidelines for the management of heart failure, European Heart Journal, publicat la 28 august 2026.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <p className="text-sm text-vernil-700 italic">
+                Articolul are scop informativ si nu inlocuieste consultatia cardiologica. Tratamentul insuficientei cardiace se stabileste individual, in functie de tipul bolii, simptome, analize, functia renala, tensiune si celelalte afectiuni ale pacientului.
+              </p>
+            </div>
+
+            <div className="text-center mt-8">
+              <p className="text-lg font-display text-vernil-900">Dr. Andreea Cismas</p>
+              <p className="text-vernil-700">Medic specialist cardiolog</p>
+              <p className="text-vernil-700">CordAorta Med</p>
+              <p className="text-vernil-700 italic mt-2">Pentru noi, fiecare bataie de inima conteaza.</p>
+            </div>
+
+            <div className="text-center">
+              <a
+                href="/Articol_Partea_II_Insuficienta_cardiaca_ESC_2026.docx"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="vintage-button inline-flex items-center"
+              >
+                Descarca articolul complet
+              </a>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 26,
       slug: "de-ce-obosesc-asa-de-repede-poate-fi-inima-de-vina",
       title: "De ce obosesc atât de repede? Poate fi inima de vină?",

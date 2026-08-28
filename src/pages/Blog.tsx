@@ -6,6 +6,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 27,
+      slug: "insuficienta-cardiaca-tratament-ghid-esc-2026",
+      title: "De ce obosesc atât de repede? Partea a II-a – Când diagnosticul este insuficiența cardiacă",
+      author: "Dr. Cismaș Andreea",
+      date: "28 August 2026",
+      readTime: "10",
+      excerpt: "Uneori, în spatele oboselii la efort, al lipsei de aer și al picioarelor umflate se află un diagnostic serios, dar tratabil: insuficiența cardiacă. Medicina modernă ne oferă astăzi posibilitatea de a schimba profund evoluția și viața pacientului. Ce aduce nou Ghidul ESC 2026?"
+    },
+    {
       id: 26,
       slug: "de-ce-obosesc-asa-de-repede-poate-fi-inima-de-vina",
       title: "De ce obosesc atât de repede? Poate fi inima de vină?",
