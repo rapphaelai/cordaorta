@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { ArrowRight, Heart, Award, Users, Star, Sparkles, Brain, FlaskRound as Flask, ChevronLeft, ChevronRight, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { getWhatsAppLink } from '../utils/whatsapp';
+import HiringAnnouncement from '../components/HiringAnnouncement';
 
 const Home = () => {
   const slides = [
@@ -261,6 +262,8 @@ const Home = () => {
           ))}
         </div>
       </section>
+
+      <HiringAnnouncement />
 
       {/* About Section */}
       <section className="py-16 px-4">
