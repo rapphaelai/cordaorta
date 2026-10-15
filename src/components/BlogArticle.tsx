@@ -19,6 +19,223 @@ const BlogArticle = () => {
 
   const articles: BlogArticleData[] = [
     {
+      id: 28,
+      slug: "ma-doare-in-piept-este-inima-sau-altceva",
+      title: "Mă doare în piept. Este inima sau altceva?",
+      author: "Dr. Cismaș Andreea",
+      date: "15 Octombrie 2026",
+      readTime: "8",
+      content: (
+        <>
+          <div className="space-y-8">
+            <p className="text-xl text-vernil-800 font-semibold italic">
+              Cardiologul explică
+            </p>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <p className="text-lg text-vernil-800 italic mb-2">„Simt o apăsare în piept.”</p>
+              <p className="text-lg text-vernil-800 italic mb-2">„Mă arde în capul pieptului.”</p>
+              <p className="text-lg text-vernil-800 italic mb-2">„Durerea se duce spre braț.”</p>
+              <p className="text-lg text-vernil-800 italic">„Este de la inimă, de la stomac sau de la coloană?”</p>
+            </div>
+
+            <p className="text-lg text-vernil-800">
+              Durerea în piept nu înseamnă automat infarct. Poate avea cauze cardiace, pulmonare, digestive, musculare sau poate apărea în timpul unui episod de anxietate.
+            </p>
+            <p className="text-lg text-vernil-800 font-semibold">
+              Totuși, simptomele se pot asemăna, iar cauza nu poate fi stabilită întotdeauna acasă. De aceea, o durere nouă, intensă sau diferită de ceea ce ai simțit anterior nu trebuie ignorată.
+            </p>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-red-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum se poate manifesta durerea cardiacă?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Durerea produsă de reducerea fluxului de sânge către inimă nu este întotdeauna o durere propriu-zisă. Pacientul o poate descrie ca:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>apăsare, presiune sau greutate în piept;</li>
+                <li>strângere ori constricție;</li>
+                <li>arsură sau senzație asemănătoare indigestiei;</li>
+                <li>disconfort în centrul pieptului;</li>
+                <li>durere care se extinde spre unul sau ambele brațe, umeri, spate, gât, mandibulă ori partea superioară a abdomenului.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                În angina stabilă, disconfortul apare frecvent la mers rapid, urcatul scărilor, frig sau stres emoțional și se ameliorează după oprirea efortului. Chiar dacă trece în repaus, simptomul necesită evaluare cardiologică.[1]
+              </p>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Dacă durerea apare mai frecvent, la eforturi tot mai mici, durează mai mult sau începe să apară în repaus, situația poate fi instabilă și trebuie evaluată rapid.[2,3]
+              </p>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Când trebuie să sunăm la 112?
+              </h3>
+              <p className="text-lg mb-3">Solicitați imediat ajutor medical dacă durerea:</p>
+              <ul className="list-disc pl-6 text-lg space-y-2">
+                <li>este nouă, intensă sau persistentă;</li>
+                <li>durează mai mult de câteva minute;</li>
+                <li>dispare și reapare;</li>
+                <li>apare în repaus sau la un efort foarte mic;</li>
+                <li>este diferită ori mai puternică decât episoadele anterioare;</li>
+                <li>este însoțită de lipsă de aer, transpirații reci, greață, amețeală, slăbiciune marcată sau pierderea stării de conștiență;</li>
+                <li>se extinde spre brațe, spate, gât sau mandibulă.</li>
+              </ul>
+              <p className="text-lg mt-4 font-semibold">
+                În această situație, nu așteptați să vedeți dacă trece și nu conduceți singur spre spital. Sunați la 112.
+              </p>
+              <p className="text-lg mt-4">
+                O durere bruscă, extrem de intensă, care iradiază spre spate, precum și durerea asociată cu lipsă severă de aer pot indica și alte urgențe cardiovasculare, precum disecția de aortă sau embolia pulmonară.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-amber-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Femeile pot avea și alte manifestări
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Durerea sau disconfortul toracic reprezintă un simptom important atât la femei, cât și la bărbați. Unele femei pot prezenta însă mai frecvent simptome asociate precum:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>lipsă de aer;</li>
+                <li>greață sau vărsături;</li>
+                <li>transpirații reci;</li>
+                <li>durere în spate, umăr ori mandibulă;</li>
+                <li>oboseală neobișnuită;</li>
+                <li>amețeală sau stare generală greu de explicat.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Aceste manifestări nu trebuie puse automat pe seama stresului, oboselii sau menopauzei.[4]
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-blue-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Dacă durerea se modifică la mișcare, sigur nu este inima?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4 font-semibold">Nu neapărat.</p>
+              <p className="text-lg text-vernil-800 mb-4">
+                O durere bine localizată, accentuată la apăsare, mișcare sau inspirație profundă este mai frecvent de origine musculară ori costală, dar această caracteristică nu exclude singură o problemă cardiacă.
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">
+                La fel, senzația de arsură nu înseamnă întotdeauna reflux gastric. Uneori, ischemia cardiacă poate semăna cu o indigestie.
+              </p>
+              <p className="text-lg text-vernil-800">
+                De aceea, expresia „durere atipică” este tot mai puțin recomandată. Simptomele trebuie considerate cardiace, posibil cardiace sau non-cardiace numai după evaluarea lor corectă.[4]
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum se stabilește cauza?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4">
+                Evaluarea începe prin discutarea simptomelor și a factorilor de risc: hipertensiune arterială, diabet, colesterol crescut, fumat, boală renală, antecedente cardiovasculare sau cazuri de boală cardiacă în familie.
+              </p>
+              <p className="text-lg text-vernil-800 mb-3">În cazul durerii acute, investigațiile pot include:</p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>electrocardiograma;</li>
+                <li>determinarea troponinei cardiace de înaltă sensibilitate;</li>
+                <li>repetarea EKG-ului și a troponinei atunci când este necesar;</li>
+                <li>examenul clinic și monitorizarea funcțiilor vitale;</li>
+                <li>investigații imagistice, în funcție de situație.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Un EKG normal efectuat o singură dată nu exclude întotdeauna un sindrom coronarian acut.[2–4]
+              </p>
+            </div>
+
+            <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Troponina crescută înseamnă întotdeauna infarct?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-4 font-semibold">Nu.</p>
+              <p className="text-lg text-vernil-800 mb-4">
+                Noua Definiție universală a infarctului miocardic din 2026, elaborată împreună de ESC, ACC, AHA și WHF, subliniază diferența dintre infarctul miocardic și alte forme de leziune a mușchiului cardiac.[5]
+              </p>
+              <p className="text-lg text-vernil-800 mb-3">
+                O valoare crescută a troponinei arată că există o leziune miocardică, dar nu stabilește singură cauza și nu înseamnă automat infarct. Rezultatul trebuie interpretat în dinamică, împreună cu:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>simptomele pacientului;</li>
+                <li>modificările EKG;</li>
+                <li>contextul clinic;</li>
+                <li>investigațiile imagistice, atunci când sunt necesare.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                Documentul din 2026 recomandă utilizarea traseelor rapide de diagnostic bazate pe troponina cardiacă de înaltă sensibilitate și clasifică infarctul în funcție de mecanismul care l-a produs.[5]
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-green-500">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Ce investigații pot fi necesare ulterior?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Pentru durerile stabile sau repetate, medicul poate recomanda, în funcție de riscul și particularitățile pacientului:
+              </p>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>ecografie cardiacă;</li>
+                <li>angio-CT coronarian;</li>
+                <li>test de efort;</li>
+                <li>ecografie de stres;</li>
+                <li>tomoscintigrafie de perfuzie;</li>
+                <li>RMN cardiac de stres;</li>
+                <li>coronarografie, în cazurile selectate.</li>
+              </ul>
+              <p className="text-lg text-vernil-800 mt-4">
+                Nu orice pacient are nevoie de toate aceste investigații. Alegerea lor trebuie personalizată.[1]
+              </p>
+              <p className="text-lg text-vernil-800 mt-4 font-semibold">
+                Nu încerca să stabilești singur cauza durerii și nu o pune automat pe seama stomacului, coloanei sau stresului.
+              </p>
+            </div>
+
+            <div className="bg-vernil-100 p-6 rounded-lg border-2 border-vernil-600 text-center">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Pentru dureri repetate sau apărute la efort
+              </h3>
+              <p className="text-lg text-vernil-800 mb-2">
+                Programează o evaluare cardiologică la <strong>CordAorta Med</strong>:
+              </p>
+              <p className="text-lg text-vernil-800 mb-2">
+                Tel: <strong>0740 044 206</strong> sau <strong>0754 508 172</strong>
+              </p>
+              <p className="text-lg text-vernil-800 mb-4">Str. Steagului nr. 91A, Arad</p>
+              <p className="text-lg text-vernil-900 font-semibold">
+                Durerea bruscă, intensă sau persistentă, însoțită de lipsă de aer, transpirații reci, greață ori stare de leșin reprezintă o urgență: sunați la 112.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <h4 className="text-lg font-display text-vernil-900 mb-3">Referințe medicale</h4>
+              <ol className="list-decimal pl-6 text-sm text-vernil-700 space-y-1">
+                <li>European Society of Cardiology – 2024 ESC Guidelines for the Management of Chronic Coronary Syndromes.</li>
+                <li>European Society of Cardiology – 2023 ESC Guidelines for the Management of Acute Coronary Syndromes.</li>
+                <li>ACC/AHA/ACEP/NAEMSP/SCAI – 2025 Guideline for the Management of Patients With Acute Coronary Syndromes.</li>
+                <li>AHA/ACC – 2021 Guideline for the Evaluation and Diagnosis of Chest Pain.</li>
+                <li>ESC/ACC/AHA/WHF – Fifth Universal Definition of Myocardial Infarction, 2026.</li>
+              </ol>
+            </div>
+
+            <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
+              <p className="text-sm text-vernil-700 italic">
+                Material cu caracter informativ, actualizat în octombrie 2026. Nu înlocuiește consultația și evaluarea medicală individuală.
+              </p>
+            </div>
+
+            <div className="text-center mt-8">
+              <p className="text-lg font-display text-vernil-900">Dr. Andreea Cismaș</p>
+              <p className="text-vernil-700">Medic specialist cardiolog</p>
+              <p className="text-vernil-700">CordAorta Med</p>
+              <p className="text-vernil-700 italic mt-2">Pentru noi, fiecare bătaie de inimă contează.</p>
+            </div>
+          </div>
+        </>
+      )
+    },
+    {
       id: 27,
       slug: "insuficienta-cardiaca-tratament-ghid-esc-2026",
       title: "De ce obosesc atât de repede? Partea a II-a – Când diagnosticul este insuficiența cardiacă",

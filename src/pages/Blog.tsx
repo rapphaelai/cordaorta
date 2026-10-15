@@ -6,6 +6,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 const Blog = () => {
   const articles = [
     {
+      id: 28,
+      slug: "ma-doare-in-piept-este-inima-sau-altceva",
+      title: "Mă doare în piept. Este inima sau altceva?",
+      author: "Dr. Cismaș Andreea",
+      date: "15 Octombrie 2026",
+      readTime: "8",
+      excerpt: "Durerea în piept nu înseamnă automat infarct. Poate avea cauze cardiace, pulmonare, digestive, musculare sau poate apărea în timpul unui episod de anxietate. Totuși, simptomele se pot asemăna, iar cauza nu poate fi stabilită întotdeauna acasă. Când trebuie să sunăm la 112 și cum se stabilește cauza?"
+    },
+    {
       id: 27,
       slug: "insuficienta-cardiaca-tratament-ghid-esc-2026",
       title: "De ce obosesc atât de repede? Partea a II-a – Când diagnosticul este insuficiența cardiacă",
