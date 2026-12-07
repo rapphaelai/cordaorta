@@ -26,9 +26,18 @@ const BlogArticle = () => {
       author: "Dr. Lupei Andrada",
       date: "7 Decembrie 2026",
       readTime: "3",
+      image: "https://cordaortamed.ro/images/gripa-vsr-copii.jpg",
       content: (
         <>
           <div className="space-y-8">
+            <div className="rounded-lg overflow-hidden mb-8 max-w-xl mx-auto">
+              <img
+                src="/images/gripa-vsr-copii.jpg"
+                alt="Gripa și VSR la copii – CordAorta Med, Dr. Lupei Andrada, medic pediatru"
+                className="w-full h-auto object-cover rounded-lg"
+              />
+            </div>
+
             <p className="text-xl text-vernil-800 font-semibold italic">
               Medicul pediatru explică
             </p>
