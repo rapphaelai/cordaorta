@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Calendar, Heart, ArrowLeft } from 'lucide-react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { getWhatsAppLink } from '../utils/whatsapp';
+import AuthorAvatar from './AuthorAvatar';
 
 interface BlogArticleData {
   id: number;
@@ -18,6 +19,110 @@ const BlogArticle = () => {
   const { slug } = useParams<{ slug: string }>();
 
   const articles: BlogArticleData[] = [
+    {
+      id: 29,
+      slug: "gripa-si-vsr-la-copii-simptome-ingrijire-semne-de-alarma",
+      title: "Gripă și virusul sincițial respirator la copii: simptome, îngrijire și semne de alarmă",
+      author: "Dr. Lupei Andrada",
+      date: "7 Decembrie 2026",
+      readTime: "3",
+      content: (
+        <>
+          <div className="space-y-8">
+            <p className="text-xl text-vernil-800 font-semibold italic">
+              Medicul pediatru explică
+            </p>
+
+            <p className="text-lg text-vernil-800">
+              <strong>Gripa</strong> și infecția cu <strong>virusul sincițial respirator (VSR)</strong> sunt frecvente în sezonul rece. Ambele pot provoca febră și tuse, însă VSR poate evolua uneori spre bronșiolită sau pneumonie, mai ales la sugari.
+            </p>
+            <p className="text-lg text-vernil-800 font-semibold">
+              Simptomele se pot suprapune, așa că diagnosticul nu se stabilește doar după felul în care tușește copilul.
+            </p>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum se manifestă gripa?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Gripa începe adesea brusc. Copilul poate avea febră, frisoane, dureri musculare sau de cap, oboseală, tuse și durere în gât. La unii copii apar și vărsături sau diaree.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Copiii sub 5 ani, în special cei sub 2 ani, și copiii cu anumite boli cronice au un risc mai mare de complicații.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum se manifestă infecția cu VSR?
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                VSR începe adesea cu nas înfundat sau secreții nazale, tuse și poftă de mâncare redusă. La unii copii, respirația se poate îngreuna după câteva zile.
+              </p>
+              <p className="text-lg text-vernil-800 mb-3">
+                Sugarii pot deveni iritabili sau neobișnuit de somnolenți, pot mânca mai puțin ori pot avea pauze de respirație. Febra poate lipsi.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Prematurii și copiii cu boli cronice de inimă, plămâni sau imunitate pot avea risc mai mare de forme severe.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Cum îl îngrijim acasă?
+              </h3>
+              <ul className="list-disc pl-6 text-lg text-vernil-800 space-y-2">
+                <li>Oferiți-i copilului lichide și urmăriți-i respirația, alimentația și urinarea.</li>
+                <li>Pentru febră sau disconfort, folosiți medicamente potrivite vârstei și greutății, conform recomandării medicului.</li>
+                <li>Antibioticele nu tratează infecțiile virale.</li>
+                <li>În gripă, medicul poate recomanda tratament antiviral, mai ales copiilor cu risc crescut sau cu forme severe. Acesta este mai eficient când este început cât mai devreme.</li>
+              </ul>
+            </div>
+
+            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+              <h3 className="text-2xl font-display mb-4">
+                Când cerem ajutor medical?
+              </h3>
+              <p className="text-lg mb-3">Solicitați evaluare medicală urgentă dacă copilul:</p>
+              <ul className="list-disc pl-6 text-lg space-y-2">
+                <li>respiră greu sau foarte repede;</li>
+                <li>i se retrag coastele când respiră;</li>
+                <li>are buzele vineții;</li>
+                <li>este greu de trezit;</li>
+                <li>nu poate bea ori urinează mult mai rar.</li>
+              </ul>
+              <p className="text-lg mt-4 font-semibold">
+                Febra la un sugar sub 3 luni necesită evaluare medicală promptă. Dacă simptomele se agravează sau reapar după o ameliorare, cereți sfatul medicului.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg border-l-4 border-vernil-600">
+              <h3 className="text-2xl font-display text-vernil-900 mb-4">
+                Prevenție
+              </h3>
+              <p className="text-lg text-vernil-800 mb-3">
+                Vaccinarea antigripală anuală este recomandată începând de la vârsta de 6 luni, conform indicației medicului.
+              </p>
+              <p className="text-lg text-vernil-800 mb-3">
+                Pentru protecția sugarilor împotriva formelor severe de VSR există opțiuni de imunizare. Întrebați medicul despre recomandările și disponibilitatea din România.
+              </p>
+              <p className="text-lg text-vernil-800">
+                Spălatul mâinilor, aerisirea încăperilor și evitarea contactului apropiat cu persoanele bolnave ajută la reducerea răspândirii virusurilor.
+              </p>
+            </div>
+
+            <div className="bg-vernil-50 p-6 rounded-lg">
+              <p className="text-base text-vernil-700 italic">
+                Articol informativ. Pentru diagnostic și recomandări adaptate copilului, adresați-vă medicului pediatru.
+              </p>
+              <p className="text-lg text-vernil-800 font-semibold mt-4">
+                Dr. Lupei Andrada, medic pediatru
+              </p>
+            </div>
+          </div>
+        </>
+      ),
+    },
     {
       id: 28,
       slug: "ma-doare-in-piept-este-inima-sau-altceva",
@@ -4106,11 +4211,7 @@ const BlogArticle = () => {
             <div className="mb-8">
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center space-x-4">
-                  <img
-                    src={article.author === "Dr. Toda Laura" ? "https://imgur.com/abqInMj.jpeg" : "https://i.imgur.com/bFP0kI6.jpeg"}
-                    alt={article.author}
-                    className="w-12 h-12 rounded-full object-cover"
-                  />
+                  <AuthorAvatar author={article.author} />
                   <div>
                     <h3 className="font-display text-vernil-900">{article.author}</h3>
                     <p className="text-sm text-vernil-700">{article.date}</p>

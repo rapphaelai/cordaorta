@@ -2,9 +2,19 @@ import React from 'react';
 import { Calendar, Heart, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { getWhatsAppLink } from '../utils/whatsapp';
+import AuthorAvatar from '../components/AuthorAvatar';
 
 const Blog = () => {
   const articles = [
+    {
+      id: 29,
+      slug: "gripa-si-vsr-la-copii-simptome-ingrijire-semne-de-alarma",
+      title: "Gripă și virusul sincițial respirator la copii: simptome, îngrijire și semne de alarmă",
+      author: "Dr. Lupei Andrada",
+      date: "7 Decembrie 2026",
+      readTime: "3",
+      excerpt: "Gripa și infecția cu virusul sincițial respirator (VSR) sunt frecvente în sezonul rece. Ambele pot provoca febră și tuse, însă VSR poate evolua uneori spre bronșiolită sau pneumonie, mai ales la sugari. Cum le recunoaștem, cum îngrijim copilul acasă și când cerem ajutor medical?"
+    },
     {
       id: 28,
       slug: "ma-doare-in-piept-este-inima-sau-altceva",
@@ -250,11 +260,7 @@ const Blog = () => {
               <article key={article.id} className="vintage-card">
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center space-x-4">
-                    <img
-                      src={article.author === "Dr. Toda Laura" ? "https://imgur.com/abqInMj.jpeg" : article.author === "Dr. Avram Adela" ? "https://imgur.com/wFMvUER.jpeg" : "https://i.imgur.com/bFP0kI6.jpeg"}
-                      alt={article.author}
-                      className="w-12 h-12 rounded-full object-cover"
-                    />
+                    <AuthorAvatar author={article.author} />
                     <div>
                       <h3 className="font-display text-vernil-900">{article.author}</h3>
                       <p className="text-sm text-vernil-700">{article.date}</p>
