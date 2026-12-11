@@ -25,6 +25,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      # Per-article pages with their own title/image for Facebook & WhatsApp previews
+      - run: node scripts/prerender-blog-meta.mjs
       # SPA fallback so direct links like /blog/... work on GitHub Pages
       - run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
