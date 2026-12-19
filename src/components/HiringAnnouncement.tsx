@@ -11,7 +11,7 @@ const specialties = [
 const HiringAnnouncement = () => {
   return (
     <section className="px-4 pt-12" aria-labelledby="anunt-angajare">
-      <div className="max-w-6xl mx-auto bg-vernil-900 text-cream rounded-2xl shadow-2xl overflow-hidden ring-4 ring-cream">
+      <div className="max-w-6xl mx-auto bg-vernil-600 text-cream rounded-2xl shadow-2xl overflow-hidden ring-4 ring-cream">
         <div className="grid lg:grid-cols-5">
           <div className="lg:col-span-3 p-8 md:p-10">
             <div className="inline-flex items-center gap-2 bg-amber-400 text-vernil-900 px-4 py-1.5 rounded-full text-sm font-semibold uppercase tracking-wide mb-6">
@@ -34,7 +34,7 @@ const HiringAnnouncement = () => {
             </p>
           </div>
 
-          <div className="lg:col-span-2 bg-vernil-800 p-8 md:p-10 flex flex-col justify-between gap-8">
+          <div className="lg:col-span-2 bg-vernil-700 p-8 md:p-10 flex flex-col justify-between gap-8">
             <div>
               <p className="text-sm uppercase tracking-wider text-amber-300 font-semibold mb-4">
                 Căutăm medici specialiști (angajare sau colaborare)
@@ -43,7 +43,7 @@ const HiringAnnouncement = () => {
                 {specialties.map(({ icon: Icon, label }) => (
                   <li
                     key={label}
-                    className="flex items-center gap-3 bg-vernil-900/60 rounded-lg px-4 py-3 transition-transform duration-300 hover:translate-x-1"
+                    className="flex items-center gap-3 bg-vernil-600 rounded-lg px-4 py-3 transition-transform duration-300 hover:translate-x-1"
                   >
                     <Icon className="h-5 w-5 flex-shrink-0 text-amber-300" />
                     <span className="text-cream">{label}</span>

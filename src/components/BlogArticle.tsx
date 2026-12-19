@@ -88,7 +88,7 @@ const BlogArticle = () => {
               </ul>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-6 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Când cerem ajutor medical?
               </h3>
@@ -182,7 +182,7 @@ const BlogArticle = () => {
               </p>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-6 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Când trebuie să sunăm la 112?
               </h3>
@@ -426,7 +426,7 @@ const BlogArticle = () => {
               </p>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-6 rounded-lg">
               <p className="text-lg italic">
                 Medicina evolueaza, Slava Domnului! Iar noi, cu ajutorul Lui si folosind cu responsabilitate stiinta, putem salva vieti si putem reda oamenilor speranta.
               </p>
@@ -530,7 +530,7 @@ const BlogArticle = () => {
               </ul>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-6 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Cand este o urgenta
               </h3>
@@ -700,7 +700,7 @@ const BlogArticle = () => {
               </p>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-6 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-6 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Cand este nevoie de ajutor imediat?
               </h3>
@@ -2005,7 +2005,7 @@ const BlogArticle = () => {
               </p>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-8 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Programează-te acum
               </h3>
@@ -2109,7 +2109,7 @@ const BlogArticle = () => {
               </ul>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-8 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Abordare integrată CordAorta Med
               </h3>
@@ -2217,7 +2217,7 @@ const BlogArticle = () => {
                 </ul>
               </div>
 
-              <div className="bg-vernil-900 text-cream p-4 rounded mb-4">
+              <div className="bg-vernil-600 text-cream p-4 rounded mb-4">
                 <p className="text-lg font-semibold">
                   Toate aceste manifestări sunt simptome clasice de accident vascular ischemic.
                 </p>
@@ -2261,7 +2261,7 @@ const BlogArticle = () => {
               </div>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-8 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Concluzie
               </h3>
@@ -2292,7 +2292,7 @@ const BlogArticle = () => {
             Tratamentul anticoagulant modern (DOAC) sau AVK reduce dramatic riscul de accident vascular cerebral, embolie pulmonară sau alte tromboze. Conform ghidurilor ESC 2024, ACC 2020, EHRA 2021 și actualizărilor clinice din 2025, scăderea dozelor de anticoagulant în fața unei sângerări este o eroare dacă nu este investigată cauza reală.
           </p>
 
-          <div className="bg-vernil-900 text-cream p-6 rounded-lg mb-8">
+          <div className="bg-vernil-600 text-cream p-6 rounded-lg mb-8">
             <p className="text-xl font-semibold text-center">
               Anticoagulantul nu produce tumori, ulcerații sau leziuni structurale. El doar le face vizibile. 🩸
             </p>
@@ -2383,7 +2383,7 @@ const BlogArticle = () => {
               </ul>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-8 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Concluzie
               </h3>
@@ -2629,7 +2629,7 @@ const BlogArticle = () => {
               </div>
             </div>
 
-            <div className="bg-vernil-900 text-cream p-8 rounded-lg">
+            <div className="bg-vernil-600 text-cream p-8 rounded-lg">
               <h3 className="text-2xl font-display mb-4">
                 Concluzie: Diabetul nu este doar o glicemie — este un risc cardiovascular major
               </h3>

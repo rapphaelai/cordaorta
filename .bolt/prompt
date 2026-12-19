@@ -6,3 +6,5 @@ Use icons from lucide-react for logos.
 
 Use stock photos from unsplash where appropriate, only valid URLs you know exist. Do not download the images, only link to them in image tags.
 
+
+CordAorta Med color rule (requested by the client): never use black or near-black backgrounds for boxes, cards, callouts or announcements. Do not use bg-black, bg-vernil-900 or bg-vernil-800 for them. The darkest allowed box background is dark green: bg-vernil-600 (main) or bg-vernil-700 (inner/secondary areas), with text-cream text.
